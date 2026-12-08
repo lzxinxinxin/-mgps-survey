@@ -1,0 +1,3018 @@
+[
+  {
+    "number": 1,
+    "key": "seo2014diagram",
+    "title": "Diagram Understanding in Geometry Questions",
+    "authors": "Min Joon Seo, Hannaneh Hajishirzi, Ali Farhadi, Oren Etzioni",
+    "year": "2014",
+    "venue": "Proc. AAAI Conf. Artif. Intell.",
+    "url": "https://doi.org/10.1609/aaai.v28i1.9146",
+    "categories": [
+      "information"
+    ]
+  },
+  {
+    "number": 2,
+    "key": "seo2015solving",
+    "title": "Solving Geometry Problems: Combining Text and Diagram Interpretation",
+    "authors": "Minjoon Seo, Hannaneh Hajishirzi, Ali Farhadi, Oren Etzioni, Clint Malcolm",
+    "year": "2015",
+    "venue": "Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP)",
+    "url": "https://doi.org/10.18653/v1/D15-1171",
+    "categories": [
+      "information"
+    ]
+  },
+  {
+    "number": 3,
+    "key": "cn052",
+    "title": "Inter-GPS: Interpretable Geometry Problem Solving with Formal Language and Symbolic Reasoning",
+    "authors": "Pan Lu, Ran Gong, Shibiao Jiang, Liang Qiu, Siyuan Huang, Xiaodan Liang, Song-Chun Zhu",
+    "year": "2021",
+    "venue": "Proc. 59th Annu. Meeting Assoc. Comput. Linguist. and 11th Int. Joint Conf. Natural Lang. Process. (ACL-IJCNLP), vol. 1, Long Papers",
+    "url": "https://doi.org/10.18653/v1/2021.acl-long.528",
+    "categories": [
+      "information",
+      "methods",
+      "training",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 4,
+    "key": "anderson1985geometrytutor",
+    "title": "The Geometry Tutor",
+    "authors": "John R. Anderson, C. Franklin Boyle, Gregg Yost",
+    "year": "1985",
+    "venue": "Proc. 9th Int. Joint Conf. Artif. Intell. (IJCAI)",
+    "url": "https://ijcai.org/proceedings/1985/0001.pdf",
+    "categories": []
+  },
+  {
+    "number": 5,
+    "key": "wang2015igeotutor",
+    "title": "Automated Geometry Theorem Proving for Human-Readable Proofs",
+    "authors": "Ke Wang, Zhendong Su",
+    "year": "2015",
+    "venue": "Proc. 24th Int. Joint Conf. Artif. Intell. (IJCAI)",
+    "url": "https://ijcai.org/proceedings/2015/172",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 6,
+    "key": "hoffmann2005constraintcad",
+    "title": "Constraint-Based Computer-Aided Design",
+    "authors": "Christoph M. Hoffmann",
+    "year": "2005",
+    "venue": "J. Comput. Inf. Sci. Eng.",
+    "url": "https://doi.org/10.1115/1.1979508",
+    "categories": []
+  },
+  {
+    "number": 7,
+    "key": "hoffmann2005brief",
+    "title": "A Brief on Constraint Solving",
+    "authors": "Christoph M. Hoffmann, Robert Joan-Arinyo",
+    "year": "2005",
+    "venue": "Comput.-Aided Des. Appl.",
+    "url": "https://doi.org/10.1080/16864360.2005.10738330",
+    "categories": []
+  },
+  {
+    "number": 8,
+    "key": "cn001",
+    "title": "FormalGeo: An Extensible Formalized Framework for Olympiad Geometric Problem Solving",
+    "authors": "Xiaokai Zhang, Na Zhu, Yiming He, Jia Zou, Qike Huang, Xiaoxiao Jin, Yanjun Guo, Chenyang Mao, Yang Li, Zhe Zhu, Dengfeng Yue, Fangzhen Zhu, Yifan Wang, Yiwen Huang, Runan Wang, Cheng Qin, Zhenbing Zeng, Shaorong Xie, Xiangfeng Luo, Tuo Leng",
+    "year": "2023",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2310.18021",
+    "categories": [
+      "information",
+      "methods",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 9,
+    "key": "cn087",
+    "title": "Solving olympiad geometry without human demonstrations",
+    "authors": "Trieu H. Trinh, Yuhuai Wu, Quoc V. Le, He He, Thang Luong",
+    "year": "2024",
+    "venue": "Nature",
+    "url": "https://doi.org/10.1038/s41586-023-06747-5",
+    "categories": [
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 10,
+    "key": "cn177",
+    "title": "MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts",
+    "authors": "Pan Lu, Hritik Bansal, Tony Xia, Jiacheng Liu, Chunyuan Li, Hannaneh Hajishirzi, Hao Cheng, Kai-Wei Chang, Michel Galley, Jianfeng Gao",
+    "year": "2024",
+    "venue": "Proc. 12th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/663bce02a0050c4a11f1eb8a7f1429d3-Abstract-Conference.html",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 11,
+    "key": "cn179",
+    "title": "MATHVERSE: Does Your Multi-modal LLM Truly See the Diagrams in Visual Math Problems?",
+    "authors": "Renrui Zhang, Dongzhi Jiang, Yichi Zhang, Haokun Lin, Ziyu Guo, Pengshuo Qiu, Aojun Zhou, Pan Lu, Kai-Wei Chang, Yu Qiao, Peng Gao, Hongsheng Li",
+    "year": "2024",
+    "venue": "Proc. Eur. Conf. Comput. Vis. (ECCV)",
+    "url": "https://doi.org/10.1007/978-3-031-73242-3_10",
+    "categories": [
+      "information",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 12,
+    "key": "cn054",
+    "title": "PGDP5K: A Diagram Parsing Dataset for Plane Geometry Problems",
+    "authors": "Yihan Hao, Mingliang Zhang, Fei Yin, Lin-Lin Huang",
+    "year": "2022",
+    "venue": "Proc. 26th Int. Conf. Pattern Recognit. (ICPR)",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9956397/",
+    "categories": [
+      "training",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 13,
+    "key": "cn058",
+    "title": "Pi-GPS: Enhancing Geometry Problem Solving by Unleashing the Power of Diagrammatic Information",
+    "authors": "Junbo Zhao, Ting Zhang, Jiayu Sun, Mi Tian, Hua Huang",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "url": "https://doi.org/10.1109/iccv51701.2025.00150",
+    "categories": [
+      "information",
+      "methods"
+    ]
+  },
+  {
+    "number": 14,
+    "key": "cn027",
+    "title": "Geoparsing: Diagram Parsing for Plane and Solid Geometry with a Unified Formal Language",
+    "authors": "Peijie Wang, Ming-Liang Zhang, Jun Cao, Chao Deng, Dekang Ran, Pi Bu, Hongda Sun, Xuan Zhang, Yingyao Wang, Jun Song, Bo Zheng, Fei Yin, Cheng-Lin Liu",
+    "year": "2026",
+    "venue": "Findings Assoc. Comput. Linguist. (ACL)",
+    "url": "https://doi.org/10.18653/v1/2026.findings-acl.1494",
+    "categories": [
+      "information",
+      "training",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 15,
+    "key": "cn032",
+    "title": "GeoReform: Reflective Formalization Evolution for Multimodal Geometry Problem Solving",
+    "authors": "Jialu Wang, Ruichen Zhang, Xiaoou Liu, Hua Wei, Tianlong Chen",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2610.12391",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 16,
+    "key": "cn105",
+    "title": "BiNSGPS: Geometry Problem Solving via Bidirectional Neuro-Symbolic Interaction",
+    "authors": "Qi Wang, Peijie Wang, Fei Yin, Cheng-Lin Liu",
+    "year": "2026",
+    "venue": "Findings Assoc. Comput. Linguist. (EMNLP)",
+    "url": "https://doi.org/10.18653/2026.findings-emnlp.174",
+    "categories": [
+      "information",
+      "methods"
+    ]
+  },
+  {
+    "number": 17,
+    "key": "cn109",
+    "title": "Fuse, Reason and Verify: Geometry Problem Solving with Parsed Clauses from Diagram",
+    "authors": "Ming-Liang Zhang, Zhong-Zhi Li, Fei Yin, Liang Lin, Cheng-Lin Liu",
+    "year": "2024",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2407.07327",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 18,
+    "key": "cn211",
+    "title": "GeoSense: Evaluating Identification and Application of Geometric Principles in Multimodal Reasoning",
+    "authors": "Liangyu Xu, Yingxiu Zhao, Jingyun Wang, Yingyao Wang, Bu Pi, Chen Wang, Mingliang Zhang, Jihao Gu, Xiang Li, Xiaoyong Zhu, Jun Song, Bo Zheng",
+    "year": "2025",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2504.12597",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 19,
+    "key": "cn016",
+    "title": "Gold-Medal-Level Olympiad Geometry Solving with Efficient Heuristic Auxiliary Constructions",
+    "authors": "Boyan Duan, Xiao Liang, Shuai Lu, Yaoxiang Wang, Yelong Shen, Kai-Wei Chang, Ying Nian Wu, Mao Yang, Weizhu Chen, Yeyun Gong",
+    "year": "2026",
+    "venue": "Proc. 64th Annu. Meeting Assoc. Comput. Linguist. (ACL), vol. 1, Long Papers",
+    "url": "https://doi.org/10.18653/v1/2026.acl-long.991",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 20,
+    "key": "cn198",
+    "title": "GeoLaux: A Benchmark for Evaluating MLLMs' Geometry Performance on Long-Step Problems Requiring Auxiliary Lines",
+    "authors": "Yumeng Fu, Jiayin Zhu, Lingling Zhang, Wenjun Wu, Bo Zhao, Shaoxuan Ma, Yushun Zhang, Jun Liu",
+    "year": "2026",
+    "venue": "Proc. 64th Annu. Meeting Assoc. Comput. Linguist. (ACL), vol. 1, Long Papers",
+    "url": "https://doi.org/10.18653/v1/2026.acl-long.1137",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 21,
+    "key": "cn009",
+    "title": "Newclid: A User-Friendly Replacement for AlphaGeometry",
+    "authors": "Vladmir Sicca, Tianxiang Xia, Mathïs Fédérico, Philip John Gorinski, Simon Frieder, Shangling Jui",
+    "year": "2024",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2411.11938",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 22,
+    "key": "cn014",
+    "title": "FGeo-SSS: A Search-Based Symbolic Solver for Human-like Automated Geometric Reasoning",
+    "authors": "Xiaokai Zhang, Na Zhu, Yiming He, Jia Zou, Cheng Qin, Yang Li, Tuo Leng",
+    "year": "2024",
+    "venue": "Symmetry",
+    "url": "https://doi.org/10.3390/sym16040404",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 23,
+    "key": "cn019",
+    "title": "G-LLaVA: Solving Geometric Problem with Multi-Modal Large Language Model",
+    "authors": "Jiahui Gao, Renjie Pi, Jipeng Zhang, Jiacheng Ye, Wanjun Zhong, Yufei Wang, Lanqing HONG, Jianhua Han, Hang Xu, Zhenguo Li, Lingpeng Kong",
+    "year": "2025",
+    "venue": "Proc. 13th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/09afabe33dc7db66530dea6483b22e5d-Abstract-Conference.html",
+    "categories": [
+      "information",
+      "methods",
+      "training",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 24,
+    "key": "cn020",
+    "title": "Math-LLaVA: Bootstrapping Mathematical Reasoning for Multimodal Large Language Models",
+    "authors": "Wenhao Shi, Zhiqiang Hu, Yi Bin, Junhua Liu, Yang Yang, See-Kiong Ng, Lidong Bing, Roy Ka-Wei Lee",
+    "year": "2024",
+    "venue": "Findings Assoc. Comput. Linguist. (EMNLP)",
+    "url": "https://doi.org/10.18653/v1/2024.findings-emnlp.268",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 25,
+    "key": "cn022",
+    "title": "Integrating Visual Interpretation and Linguistic Reasoning for Geometric Problem Solving",
+    "authors": "Zixian Guo, Ming Liu, Qilong Wang, Zhilong Ji, Jinfeng Bai, Lei Zhang, Wangmeng Zuo",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Guo_Integrating_Visual_Interpretation_and_Linguistic_Reasoning_for_Geometric_Problem_Solving_ICCV_2025_paper.pdf",
+    "categories": [
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 26,
+    "key": "cn137",
+    "title": "Enhancing Geometry Reasoning with Cross-Modal Rewards for Auxiliary Line Construction",
+    "authors": "Shasha Guo, Liang Pang, Xi Wang, Yanling Wang, Huawei Shen, Jing Zhang",
+    "year": "2026",
+    "venue": "Proc. ACM Int. Conf. Multimedia (MM)",
+    "url": "https://doi.org/10.1145/3767308.3836482",
+    "categories": [
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 27,
+    "key": "cn041",
+    "title": "LatentGeo: Learnable Auxiliary Constructions in Latent Space for Multimodal Geometric Reasoning",
+    "authors": "Haiying Xu, Zihan Wang, Song Dai, Zhengxuan Zhang, Kairan Dou, Xuming Hu",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2603.12166",
+    "categories": [
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 28,
+    "key": "cn104",
+    "title": "AutoGPS: Automated Geometry Problem Solving via Multimodal Formalization and Deductive Reasoning",
+    "authors": "Bowen Ping, Minnan Luo, Zhuohang Dang, Chenxi Wang, Chengyou Jia",
+    "year": "2026",
+    "venue": "Proc. 14th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/cd476d01692c508ddf1cb43c6279a704-Abstract-Conference.html",
+    "categories": [
+      "information",
+      "methods",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 29,
+    "key": "lu2022dlmathsurvey",
+    "title": "A Survey of Deep Learning for Mathematical Reasoning",
+    "authors": "Pan Lu, Liang Qiu, Wenhao Yu, Sean Welleck, Kai-Wei Chang",
+    "year": "2023",
+    "venue": "Proc. 61st Annu. Meeting Assoc. Comput. Linguist. (ACL), vol. 1, Long Papers",
+    "url": "https://doi.org/10.18653/v1/2023.acl-long.817",
+    "categories": []
+  },
+  {
+    "number": 30,
+    "key": "wang2026llmmathsurvey",
+    "title": "A Survey on Large Language Models for Mathematical Reasoning",
+    "authors": "Peng-Yuan Wang, Tian-Shuo Liu, Chenyang Wang, Ziniu Li, Yidi Wang, Shu Yan, Chengxing Jia, Xu-Hui Liu, Xinwei Chen, Jiacheng Xu, Yang Yu",
+    "year": "2026",
+    "venue": "ACM Comput. Surv.",
+    "url": "https://doi.org/10.1145/3786333",
+    "categories": []
+  },
+  {
+    "number": 31,
+    "key": "yan2024mllmsurvey",
+    "title": "A Survey of Mathematical Reasoning in the Era of Multimodal Large Language Model: Benchmark, Method & Challenges",
+    "authors": "Yibo Yan, Jiamin Su, Jianxiang He, Fangteng Fu, Xu Zheng, Yuanhuiyi Lyu, Kun Wang, Shen Wang, Qingsong Wen, Xuming Hu",
+    "year": "2025",
+    "venue": "Findings Assoc. Comput. Linguist. (ACL)",
+    "url": "https://doi.org/10.18653/v1/2025.findings-acl.614",
+    "categories": []
+  },
+  {
+    "number": 32,
+    "key": "yang2026mmrsurvey",
+    "title": "A Survey of Multimodal Mathematical Reasoning: From Perception, Alignment to Reasoning",
+    "authors": "Tianyu Yang, Sihong Wu, Yilun Zhao, Zhenwen Liang, Lisen Dai, Chen Zhao, Minhao Cheng, Arman Cohan, Xiangliang Zhang",
+    "year": "2026",
+    "venue": "Proc. 64th Annu. Meeting Assoc. Comput. Linguist. (ACL)",
+    "url": "https://aclanthology.org/2026.acl-long.1961/",
+    "categories": []
+  },
+  {
+    "number": 33,
+    "key": "zhao2025geometrysurvey",
+    "title": "Towards Geometry Problem Solving in the Large Model Era: A Survey",
+    "authors": "Yurui Zhao, Xiang Wang, Jiahong Liu, Irwin King, Zhitao Huang",
+    "year": "2025",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2506.02690",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 34,
+    "key": "cho2026planesurvey",
+    "title": "Plane Geometry Problem Solving with Multi-modal Reasoning: A Survey",
+    "authors": "Seunghyuk Cho, Zhenyue Qin, Yang Liu, Youngbin Choi, Seungbeom Lee, Dongwoo Kim",
+    "year": "2026",
+    "venue": "Findings Assoc. Comput. Linguist. (EACL)",
+    "url": "https://doi.org/10.18653/v1/2026.findings-eacl.7",
+    "categories": []
+  },
+  {
+    "number": 35,
+    "key": "ma2026dlgpssurvey",
+    "title": "A Survey of Deep Learning for Geometry Problem Solving",
+    "authors": "Jianzhe Ma, Wenxuan Wang, Qin Jin",
+    "year": "2026",
+    "venue": "Proc. 64th Annu. Meeting Assoc. Comput. Linguist. (ACL), vol. 1, Long Papers",
+    "url": "https://doi.org/10.18653/v1/2026.acl-long.1829",
+    "categories": []
+  },
+  {
+    "number": 36,
+    "key": "cn173",
+    "title": "SolidGeo: Measuring Multimodal Spatial Math Reasoning in Solid Geometry",
+    "authors": "Peijie Wang, Chao Yang, Zhong-Zhi Li, Fei yin, Dekang Ran, Mi Tian, Zhilong Ji, Jinfeng Bai, Cheng-lin Liu",
+    "year": "2025",
+    "venue": "Adv. Neural Inf. Process. Syst., Datasets and Benchmarks Track",
+    "url": "https://doi.org/10.52202/085713-2128",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 37,
+    "key": "cn174",
+    "title": "Conic10K: A Challenging Math Problem Understanding and Reasoning Dataset",
+    "authors": "Haoyi Wu, Wenyang Hui, Yezeng Chen, Weiqi Wu, Kewei Tu, Yi Zhou",
+    "year": "2023",
+    "venue": "Findings Assoc. Comput. Linguist. (EMNLP)",
+    "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.427",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 38,
+    "key": "cn193",
+    "title": "GGBench: A Geometric Generative Reasoning Benchmark for Unified Multimodal Models",
+    "authors": "Jingxuan Wei, Caijun Jia, Xi Bai, Xinglong Xu, Siyuan Li, Linzhuang Sun, Bihui Yu, Conghui He, Lijun Wu, Cheng Tan",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "url": "https://arxiv.org/abs/2511.11134",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 39,
+    "key": "cn161",
+    "title": "EAGLE: Elevating Geometric Reasoning through LLM-empowered Visual Instruction Tuning",
+    "authors": "Zhihao Li, Yao Du, Yang Liu, Yan Zhang, Yufang Liu, Mengdi Zhang, Xunliang Cai, Charles Ling, Boyu Wang",
+    "year": "2026",
+    "venue": "Neural Netw.",
+    "url": "https://arxiv.org/abs/2408.11397",
+    "categories": [
+      "information",
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 40,
+    "key": "deepseek2025r1",
+    "title": "DeepSeek-R1 Incentivizes Reasoning in LLMs through Reinforcement Learning",
+    "authors": "Daya Guo, Dejian Yang, Haowei Zhang, Junxiao Song, Peiyi Wang, Qihao Zhu, others",
+    "year": "2025",
+    "venue": "Nature",
+    "url": "https://doi.org/10.1038/s41586-025-09422-z",
+    "categories": [
+      "information"
+    ]
+  },
+  {
+    "number": 41,
+    "key": "cn203",
+    "title": "CapGeo-Bench: Decoupling Visual Perception from Reasoning and Evaluating Geometric Understanding",
+    "authors": "Yuying Li, Siyi Qian, Hao Liang, Leqi Zheng, Ruichuan An, Linzhuang Sun, Jiajun Zhang, Wentao Zhang",
+    "year": "2026",
+    "venue": "Findings Assoc. Comput. Linguist. (EMNLP)",
+    "url": "https://doi.org/10.18653/2026.findings-emnlp.1062",
+    "categories": [
+      "information",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 42,
+    "key": "cn162",
+    "title": "GeoPQA: Bridging the Visual Perception Gap in MLLMs for Geometric Reasoning",
+    "authors": "Guizhen Chen, Weiwen Xu, Hao Zhang, Hou Pong Chan, Deli Zhao, Anh Tuan Luu, Yu Rong",
+    "year": "2025",
+    "venue": "Findings Assoc. Comput. Linguist. (EMNLP)",
+    "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.1400",
+    "categories": [
+      "information",
+      "training",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 43,
+    "key": "cn053",
+    "title": "Plane Geometry Diagram Parsing",
+    "authors": "Ming-Liang Zhang, Fei Yin, Yi-Han Hao, Cheng-Lin Liu",
+    "year": "2022",
+    "venue": "Proc. 31st Int. Joint Conf. Artif. Intell. (IJCAI)",
+    "url": "https://doi.org/10.24963/ijcai.2022/228",
+    "categories": [
+      "information",
+      "training"
+    ]
+  },
+  {
+    "number": 44,
+    "key": "cn060",
+    "title": "FGeo-Parser: Autoformalization and Solution of Plane Geometric Problems",
+    "authors": "Na Zhu, Xiaokai Zhang, Qike Huang, Fangzhen Zhu, Zhenbing Zeng, Tuo Leng",
+    "year": "2025",
+    "venue": "Symmetry",
+    "url": "https://doi.org/10.3390/sym17010008",
+    "categories": [
+      "information",
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 45,
+    "key": "cn070",
+    "title": "GOLD: Geometry Problem Solver with Natural Language Description",
+    "authors": "Jiaxin Zhang, Yashar Moshfeghi",
+    "year": "2024",
+    "venue": "Findings Assoc. Comput. Linguist. (NAACL)",
+    "url": "https://doi.org/10.18653/v1/2024.findings-naacl.19",
+    "categories": [
+      "information",
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 46,
+    "key": "cn029",
+    "title": "Concise Geometric Description as a Bridge: Unleashing the Potential of LLM for Plane Geometry Problem Solving",
+    "authors": "Jingyun Wang, Dian Li, Xiaohan Wang, Gang Liu, Jiahong Yan, Guoliang Kang",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. Findings Track (CVPRF)",
+    "url": "https://ieeexplore.ieee.org/document/11698292/",
+    "categories": [
+      "information",
+      "methods"
+    ]
+  },
+  {
+    "number": 47,
+    "key": "cn003",
+    "title": "A Knowledge and Semantic Fusion Method for Automatic Geometry Problem Understanding",
+    "authors": "Ying Wang, Wei Zhou, Yongsheng Rao, Hao Guan",
+    "year": "2025",
+    "venue": "Appl. Sci.",
+    "url": "https://doi.org/10.3390/app15073857",
+    "categories": [
+      "information"
+    ]
+  },
+  {
+    "number": 48,
+    "key": "cn059",
+    "title": "RIGOR: Atomic Semantic Normalization and Declarative Constraint Reasoning for Geometry Problem Solving",
+    "authors": "Yuhang Dong, Weijie Yu, Ziheng Wang, Kunhang Lv, Rui Han, Fuqi Jia, Minghao Yin, Feifei Ma",
+    "year": "2026",
+    "venue": "Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP)",
+    "url": "https://doi.org/10.18653/2026.emnlp-main.1385",
+    "categories": [
+      "information",
+      "methods"
+    ]
+  },
+  {
+    "number": 49,
+    "key": "cn066",
+    "title": "A Symbolic Characters Aware Model for Solving Geometry Problems",
+    "authors": "Maizhen Ning, Qiu-Feng Wang, Kaizhu Huang, Xiaowei Huang",
+    "year": "2023",
+    "venue": "Proc. 31st ACM Int. Conf. Multimedia (MM)",
+    "url": "https://doi.org/10.1145/3581783.3612570",
+    "categories": [
+      "information",
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 50,
+    "key": "cn068",
+    "title": "LANS: A Layout-Aware Neural Solver for Plane Geometry Problem",
+    "authors": "Zhong-Zhi Li, Ming-Liang Zhang, Fei Yin, Cheng-Lin Liu",
+    "year": "2024",
+    "venue": "Findings Assoc. Comput. Linguist. (ACL)",
+    "url": "https://doi.org/10.18653/v1/2024.findings-acl.153",
+    "categories": [
+      "information",
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 51,
+    "key": "avigad2009formal",
+    "title": "A Formal System for Euclid's Elements",
+    "authors": "Jeremy Avigad, Edward Dean, John Mumma",
+    "year": "2009",
+    "venue": "Rev. Symb. Log.",
+    "url": "https://doi.org/10.1017/S1755020309990098",
+    "categories": [
+      "information"
+    ]
+  },
+  {
+    "number": 52,
+    "key": "cn021",
+    "title": "MathFlow: Enhancing the Perceptual Flow of MLLMs for Visual Mathematical Problems",
+    "authors": "Shuhang Chen, Hangjie Yuan, Yunqiu Xu, Pengwei Liu, Tao Feng, Jun Cen, Zeying Huang, Yi Yang",
+    "year": "2026",
+    "venue": "Proc. 64th Annu. Meeting Assoc. Comput. Linguist. (ACL), vol. 1, Long Papers",
+    "url": "https://doi.org/10.18653/v1/2026.acl-long.43",
+    "categories": [
+      "information",
+      "methods"
+    ]
+  },
+  {
+    "number": 53,
+    "key": "cn036",
+    "title": "Do Multi-Agents Solve Better Than Single? Evaluating Agentic Frameworks for Diagram-Grounded Geometry Problem Solving and Reasoning",
+    "authors": "Mahbub E. Sobhani, Md. Faiyaz Abdullah Sayeedi, Mohammad Nehad Alam, Proma Hossain Progga, Swakkhar Shatabda",
+    "year": "2026",
+    "venue": "Proc. 19th Conf. Eur. Chapter Assoc. Comput. Linguist. (EACL), vol. 4, Student Res. Workshop",
+    "url": "https://doi.org/10.18653/v1/2026.eacl-srw.4",
+    "categories": [
+      "information",
+      "methods"
+    ]
+  },
+  {
+    "number": 54,
+    "key": "cn067",
+    "title": "Encode Geometric Diagram as Geo-Graph in Geometry Problem Solving",
+    "authors": "Wenjun Wu, Lingling Zhang, Bo Zhao, Bo Li, Xinyu Zhang, Yaqiang Wu",
+    "year": "2026",
+    "venue": "Proc. AAAI Conf. Artif. Intell.",
+    "url": "https://doi.org/10.1609/aaai.v40i23.39020",
+    "categories": [
+      "information",
+      "methods"
+    ]
+  },
+  {
+    "number": 55,
+    "key": "cn024",
+    "title": "GeoFocus: Blending Efficient Global-to-Local Perception for Multimodal Geometry Problem-Solving",
+    "authors": "Linger Deng, Yuliang Liu, Wenwen Yu, Zujia Zhang, Jianzhong Ju, Zhenbo Luo, Xiang Bai",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2602.08524v1",
+    "categories": [
+      "information",
+      "training"
+    ]
+  },
+  {
+    "number": 56,
+    "key": "cn127",
+    "title": "Synthesizing Multimodal Geometry Datasets from Scratch and Enabling Visual Alignment via Plotting Code",
+    "authors": "Haobo Lin, Tianyi Bai, Chen Chen, Jiajun Zhang, Bohan Zeng, Wentao Zhang, Binhang Yuan",
+    "year": "2026",
+    "venue": "Proc. Int. Conf. Mach. Learn. (ICML)",
+    "url": "https://arxiv.org/abs/2602.18745",
+    "categories": [
+      "information",
+      "training"
+    ]
+  },
+  {
+    "number": 57,
+    "key": "cn031",
+    "title": "GeoTikzBridge: Advancing Multimodal Code Generation for Geometric Perception and Reasoning",
+    "authors": "Jiayin Sun, Caixia Sun, Boyu Yang, Hailin Li, Xiao Chen, Yi Zhang, Errui Ding, Liang Li, Chao Deng, Junlan Feng",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "url": "https://arxiv.org/abs/2603.22687",
+    "categories": [
+      "information"
+    ]
+  },
+  {
+    "number": 58,
+    "key": "gelernter1958intelligent",
+    "title": "Intelligent Behavior in Problem-Solving Machines",
+    "authors": "H. L. Gelernter, N. Rochester",
+    "year": "1958",
+    "venue": "IBM J. Res. Develop.",
+    "url": "https://doi.org/10.1147/rd.24.0336",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 59,
+    "key": "cn063",
+    "title": "GeoQA: A Geometric Question Answering Benchmark Towards Multimodal Numerical Reasoning",
+    "authors": "Jiaqi Chen, Jianheng Tang, Jinghui Qin, Xiaodan Liang, Lingbo Liu, Eric Xing, Liang Lin",
+    "year": "2021",
+    "venue": "Findings Assoc. Comput. Linguist. (ACL-IJCNLP)",
+    "url": "https://doi.org/10.18653/v1/2021.findings-acl.46",
+    "categories": [
+      "methods",
+      "training",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 60,
+    "key": "cn079",
+    "title": "FGeo-HyperGNet: Geometric Problem Solving Integrating FormalGeo Symbolic System and Hypergraph Neural Network",
+    "authors": "Xiaokai Zhang, Yang Li, Na Zhu, Cheng Qin, Zhenbing Zeng, Tuo Leng",
+    "year": "2025",
+    "venue": "Proc. 34th Int. Joint Conf. Artif. Intell. (IJCAI)",
+    "url": "https://doi.org/10.24963/ijcai.2025/527",
+    "categories": [
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 61,
+    "key": "cn075",
+    "title": "GeoCoder: Solving Geometry Problems by Generating Modular Code through Vision-Language Models",
+    "authors": "Aditya Sharma, Aman Dalmia, Mehran Kazemi, Amal Zouaq, Christopher Pal",
+    "year": "2025",
+    "venue": "Findings Assoc. Comput. Linguist. (NAACL)",
+    "url": "https://doi.org/10.18653/v1/2025.findings-naacl.410",
+    "categories": [
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 62,
+    "key": "cn076",
+    "title": "From Symbolic Perception to Logical Deduction: A Framework for Guiding Language Models in Geometric Reasoning",
+    "authors": "Weichen Dai, Rafael Medeiros Cabral, Ziyi Shou, Yan Cao, Xin Shen, Dongcai Lu, Yi Zhou",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2609.10335",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 63,
+    "key": "cn112",
+    "title": "MechGeo: Autoformalizing and Proving Euclidean Geometry in Lean 4",
+    "authors": "Hao Shen, Junyu Guo, Tian Cui, Yuxuan Xiao, Lihong Zhi",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2608.02295",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 64,
+    "key": "narboux2018synthetic",
+    "title": "Computer-Assisted Theorem Proving in Synthetic Geometry",
+    "authors": "Julien Narboux, Predrag Janičić, Jacques Fleuriot",
+    "year": "2018",
+    "venue": "Handbook of Geometric Constraint Systems Principles",
+    "url": "https://www.research.ed.ac.uk/en/publications/computer-assisted-theorem-proving-in-synthetic-geometry/",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 65,
+    "key": "chou2000deductive",
+    "title": "A Deductive Database Approach to Automated Geometry Theorem Proving and Discovering",
+    "authors": "Shang-Ching Chou, Xiao-Shan Gao, Jing-Zhong Zhang",
+    "year": "2000",
+    "venue": "J. Autom. Reason.",
+    "url": "https://doi.org/10.1023/A:1006171315513",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 66,
+    "key": "baeta2023deductive",
+    "title": "Towards a geometry deductive database prover",
+    "authors": "Nuno Baeta, Pedro Quaresma",
+    "year": "2023",
+    "venue": "Ann. Math. Artif. Intell.",
+    "url": "https://doi.org/10.1007/s10472-023-09839-0",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 67,
+    "key": "teles2023rule",
+    "title": "A Rule Based Theorem Prover: an Introduction to Proofs in Secondary Schools",
+    "authors": "Joana Teles, Vanda Santos, Pedro Quaresma",
+    "year": "2023",
+    "venue": "Electron. Proc. Theor. Comput. Sci.",
+    "url": "https://doi.org/10.4204/EPTCS.375.3",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 68,
+    "key": "sachan2017axioms",
+    "title": "From Textbooks to Knowledge: A Case Study in Harvesting Axiomatic Knowledge from Textbooks to Solve Geometry Problems",
+    "authors": "Mrinmaya Sachan, Kumar Dubey, Eric Xing",
+    "year": "2017",
+    "venue": "Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP)",
+    "url": "https://doi.org/10.18653/v1/D17-1081",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 69,
+    "key": "sachan2019discourse",
+    "title": "Discourse in Multimedia: A Case Study in Extracting Geometry Knowledge from Textbooks",
+    "authors": "Mrinmaya Sachan, Avinava Dubey, Eduard H. Hovy, Tom M. Mitchell, Dan Roth, Eric P. Xing",
+    "year": "2019",
+    "venue": "Comput. Linguist.",
+    "url": "https://doi.org/10.1162/coli_a_00360",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 70,
+    "key": "cn015",
+    "title": "Causal-R: A Causal-Reasoning Geometry Problem Solver for Optimized Solution Exploration",
+    "authors": "Wenjun Wu, Lingling Zhang, Bo Zhao, Muye Huang, QianYing Wang, Jun Liu",
+    "year": "2025",
+    "venue": "Adv. Neural Inf. Process. Syst.",
+    "url": "https://doi.org/10.52202/085713-3650",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 71,
+    "key": "janicic2026machine",
+    "title": "Geometry machine revisited",
+    "authors": "Predrag Janičić, Julien Narboux",
+    "year": "2026",
+    "venue": "Ann. Math. Artif. Intell.",
+    "url": "https://doi.org/10.1007/s10472-026-10016-2",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 72,
+    "key": "zhou2026knowledge",
+    "title": "An Efficient Automated Geometry Reasoning Method via Knowledge Merging and Semi-Conditional Rules",
+    "authors": "Q. Zhou, S. Lei, Y. Wang, H. Guan, Y. Rao",
+    "year": "2026",
+    "venue": "Mathematics",
+    "url": "https://doi.org/10.3390/math14214038",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 73,
+    "key": "phan2020intelligent",
+    "title": "Design an Intelligent Problem Solver in Geometry based on Knowledge Model of Relations",
+    "authors": "Minh N. Phan, Hien D. Nguyen, Trong T. Le, Dung A. Tran, Nha P. Tran",
+    "year": "2020",
+    "venue": "Eng. Lett.",
+    "url": "https://www.engineeringletters.com/issues_v28/issue_4/EL_28_4_17.pdf",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 74,
+    "key": "font2018qed",
+    "title": "Improving QED-Tutrix by Automating the Generation of Proofs",
+    "authors": "Ludovic Font, Philippe R. Richard, Michel Gagnon",
+    "year": "2018",
+    "venue": "Electron. Proc. Theor. Comput. Sci.",
+    "url": "https://doi.org/10.4204/EPTCS.267.3",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 75,
+    "key": "boutry2019arithmetization",
+    "title": "Formalization of the arithmetization of Euclidean plane geometry and applications",
+    "authors": "Pierre Boutry, Gabriel Braun, Julien Narboux",
+    "year": "2019",
+    "venue": "J. Symb. Comput.",
+    "url": "https://doi.org/10.1016/j.jsc.2018.04.007",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 76,
+    "key": "wu1978decision",
+    "title": "On the Decision Problem and the Mechanization of Theorem-Proving in Elementary Geometry",
+    "authors": "Wen-Tsün Wu",
+    "year": "1978",
+    "venue": "Scientia Sinica",
+    "url": "https://wtw.sjtu.edu.cn/fbwz/2667.html",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 77,
+    "key": "cn010",
+    "title": "Wu's Method Boosts Symbolic AI to Rival Silver Medalists and AlphaGeometry to Outperform Gold Medalists at IMO Geometry",
+    "authors": "Shiven Sinha, Ameya Prabhu, Ponnurangam Kumaraguru, Siddharth Bhat, Matthias Bethge",
+    "year": "2024",
+    "venue": "Proc. 4th Workshop Math. Reason. AI, NeurIPS",
+    "url": "https://arxiv.org/abs/2404.06405",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 78,
+    "key": "kapur1986grobner",
+    "title": "Using Gröbner Bases to Reason about Geometry Problems",
+    "authors": "Deepak Kapur",
+    "year": "1986",
+    "venue": "J. Symb. Comput.",
+    "url": "https://doi.org/10.1016/S0747-7171(86)80007-4",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 79,
+    "key": "brown2021inequalities",
+    "title": "Supporting Proving and Discovering Geometric Inequalities in GeoGebra by using Tarski",
+    "authors": "C. W. Brown, Z. Kovács, R. Vajda",
+    "year": "2021",
+    "venue": "Electron. Proc. Theor. Comput. Sci.",
+    "url": "https://doi.org/10.4204/EPTCS.352.18",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 80,
+    "key": "kovacs2019parts",
+    "title": "Detecting truth, just on parts",
+    "authors": "Z. Kovács, T. Recio, M. P. Vélez",
+    "year": "2019",
+    "venue": "Rev. Mat. Complut.",
+    "url": "https://doi.org/10.1007/s13163-018-0286-1",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 81,
+    "key": "kovacs2021degeneracies",
+    "title": "Dealing with Degeneracies in Automated Theorem Proving in Geometry",
+    "authors": "Z. Kovács, T. Recio, L. F. Tabera, M. P. Vélez",
+    "year": "2021",
+    "venue": "Mathematics",
+    "url": "https://doi.org/10.3390/math9161964",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 82,
+    "key": "simic2025solid",
+    "title": "Towards automated proving in solid geometry",
+    "authors": "Danijela Simić, Sana Stojanović-Đurđević, Ivana Tanasijević",
+    "year": "2025",
+    "venue": "Ann. Math. Artif. Intell.",
+    "url": "https://doi.org/10.1007/s10472-025-09975-9",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 83,
+    "key": "chou1993traditional",
+    "title": "Automated Production of Traditional Proofs for Constructive Geometry Theorems",
+    "authors": "Shang-Ching Chou, Xiao-Shan Gao, Jing-Zhong Zhang",
+    "year": "1993",
+    "venue": "Proc. 8th Annu. IEEE Symp. Logic Comput. Sci. (LICS)",
+    "url": "https://www.lfcs.inf.ed.ac.uk/events/lics/1993/ChouGaoZhang-Automatedproduction.html",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 84,
+    "key": "janicic2012area",
+    "title": "The Area Method: A Recapitulation",
+    "authors": "Predrag Janičić, Julien Narboux, Pedro Quaresma",
+    "year": "2012",
+    "venue": "J. Autom. Reason.",
+    "url": "https://doi.org/10.1007/s10817-010-9209-7",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 85,
+    "key": "heimrath2021area",
+    "title": "The Area Method in the Wolfram Language",
+    "authors": "Jack Heimrath",
+    "year": "2021",
+    "venue": "Electron. Proc. Theor. Comput. Sci.",
+    "url": "https://doi.org/10.4204/EPTCS.352.7",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 86,
+    "key": "chou1996fullangles",
+    "title": "Automated Generation of Readable Proofs with Geometric Invariants. II. Theorem Proving with Full-Angles",
+    "authors": "Shang-Ching Chou, Xiao-Shan Gao, Jing-Zhong Zhang",
+    "year": "1996",
+    "venue": "J. Autom. Reason.",
+    "url": "https://doi.org/10.1007/BF00283134",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 87,
+    "key": "li2019null",
+    "title": "Automated Theorem Proving Practice with Null Geometric Algebra",
+    "authors": "Hongbo Li",
+    "year": "2019",
+    "venue": "J. Syst. Sci. Complex.",
+    "url": "https://doi.org/10.1007/s11424-019-8354-2",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 88,
+    "key": "zhang2019point",
+    "title": "Self-evident Automated Proving Based on Point Geometry from the Perspective of Wu's Method Identity",
+    "authors": "Jingzhong Zhang, Xicheng Peng, Mao Chen",
+    "year": "2019",
+    "venue": "J. Syst. Sci. Complex.",
+    "url": "https://doi.org/10.1007/s11424-019-8350-6",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 89,
+    "key": "zou2021identity",
+    "title": "An Identity Method for Proving Geometry Theorems Based on Wu's Method",
+    "authors": "Yu Zou, Xicheng Peng, Yongsheng Rao",
+    "year": "2021",
+    "venue": "Sci. Sin. Math.",
+    "url": "https://doi.org/10.1360/SSM-2020-0108",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 90,
+    "key": "cn018",
+    "title": "A Structured Reconstruction of Identity Proofs in Wu's Method for Automated Geometric Theorem Proving",
+    "authors": "Siran Lei, Qixin Zhou, Hao Guan, Yongsheng Rao, Jingzhong Zhang",
+    "year": "2026",
+    "venue": "Mathematics",
+    "url": "https://doi.org/10.3390/math14132442",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 91,
+    "key": "peng2023complex",
+    "title": "Self-evident Automated Geometric Theorem Proving Based on Complex Number Identity",
+    "authors": "Xicheng Peng, Jingzhong Zhang, Mao Chen, Sannyuya Liu",
+    "year": "2023",
+    "venue": "J. Autom. Reason.",
+    "url": "https://doi.org/10.1007/s10817-023-09688-w",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 92,
+    "key": "kovacs2025complex",
+    "title": "Automated proving in planar geometry based on the complex number identity method and elimination",
+    "authors": "Zoltán Kovács, Xicheng Peng",
+    "year": "2025",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2511.14728",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 93,
+    "key": "mgpsG115",
+    "title": "Euclid-Omni: A Unified Neuro-Symbolic Framework for Plane Geometry",
+    "authors": "Zhaoyu Li, Hangrui Bi, Youyuan Zhang, Wenjie Ma, Zenan Li, Zhaolei Zhang, Xujie Si, Kaiyu Yang",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2608.14585",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 94,
+    "key": "li2025pyeuclid",
+    "title": "PyEuclid: A Versatile Formal Plane Geometry System in Python",
+    "authors": "Zhaoyu Li, Hangrui Bi, Jialiang Sun, Zenan Li, Kaiyu Yang, Xujie Si",
+    "year": "2025",
+    "venue": "Proc. Int. Conf. Comput. Aided Verification (CAV)",
+    "url": "https://doi.org/10.1007/978-3-031-98685-7_20",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 95,
+    "key": "cn088",
+    "title": "Gold-medalist Performance in Solving Olympiad Geometry with AlphaGeometry2",
+    "authors": "Yuri Chervonyi, Trieu H. Trinh, Miroslav Olšák, Xiaomeng Yang, Hoang H. Nguyen, Marcelo Menegali, Junehyuk Jung, Junsu Kim, Vikas Verma, Quoc V. Le, Thang Luong",
+    "year": "2025",
+    "venue": "J. Mach. Learn. Res.",
+    "url": "https://arxiv.org/abs/2502.03544",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 96,
+    "key": "hota2024naboj",
+    "title": "Solving Some Geometry Problems of the Náboj 2023 Contest with Automated Deduction in GeoGebra Discovery",
+    "authors": "A. Hota, Z. Kovács, A. Vujic",
+    "year": "2024",
+    "venue": "Electron. Proc. Theor. Comput. Sci.",
+    "url": "https://arxiv.org/abs/2401.13703",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 97,
+    "key": "alvin2017shaded",
+    "title": "Synthesis of Solutions for Shaded Area Geometry Problems",
+    "authors": "Chris Alvin, Sumit Gulwani, Rupak Majumdar, Supratik Mukhopadhyay",
+    "year": "2017",
+    "venue": "Proc. 30th Int. Florida Artif. Intell. Res. Soc. Conf. (FLAIRS)",
+    "url": "https://repository.lsu.edu/enviro_sciences_pubs/407/",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 98,
+    "key": "feng2022shaded",
+    "title": "Solving Shaded Area Problems by Constructing Equations",
+    "authors": "Zihan Feng, Xinguo Yu, Qilin Li, Huihui Sun",
+    "year": "2022",
+    "venue": "Artificial Intelligence in Education: Emerging Technologies, Models and Applications",
+    "url": "https://doi.org/10.1007/978-981-16-7527-0_8",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 99,
+    "key": "gao1998propagation",
+    "title": "Solving Geometric Constraint Systems. I. A Global Propagation Approach",
+    "authors": "Xiao-Shan Gao, Shang-Ching Chou",
+    "year": "1998",
+    "venue": "Comput.-Aided Des.",
+    "url": "https://doi.org/10.1016/S0010-4485(97)00052-3",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 100,
+    "key": "marinkovic2017argotrics",
+    "title": "ArgoTriCS – automated triangle construction solver",
+    "authors": "Vesna Marinković",
+    "year": "2017",
+    "venue": "J. Exp. Theor. Artif. Intell.",
+    "url": "https://doi.org/10.1080/0952813X.2015.1132271",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 101,
+    "key": "gulwani2011constructions",
+    "title": "Synthesizing Geometry Constructions",
+    "authors": "Sumit Gulwani, Vijay Anand Korthikanti, Ashish Tiwari",
+    "year": "2011",
+    "venue": "Proc. 32nd ACM SIGPLAN Conf. Program. Lang. Des. Implement. (PLDI)",
+    "url": "https://doi.org/10.1145/1993498.1993505",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 102,
+    "key": "bankovic2024constraint",
+    "title": "Automation of Triangle Ruler-and-Compass Constructions Using Constraint Solvers",
+    "authors": "M. Banković",
+    "year": "2024",
+    "venue": "Electron. Proc. Theor. Comput. Sci.",
+    "url": "https://doi.org/10.4204/EPTCS.398.10",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 103,
+    "key": "bankovic2025planning",
+    "title": "Automation of triangle straightedge-and-compass constructions using automated planning",
+    "authors": "M. Banković",
+    "year": "2025",
+    "venue": "Ann. Math. Artif. Intell.",
+    "url": "https://doi.org/10.1007/s10472-025-09972-y",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 104,
+    "key": "marinkovic2025readable",
+    "title": "Readable automated proofs of ruler and compass constructions",
+    "authors": "V. Marinković, T. Šukilović, V. Novaković, F. Marić",
+    "year": "2025",
+    "venue": "Ann. Math. Artif. Intell.",
+    "url": "https://doi.org/10.1007/s10472-025-09971-z",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 105,
+    "key": "gao1998constructibility",
+    "title": "Solving Geometric Constraint Systems. II. A Symbolic Approach and Decision of Rc-Constructibility",
+    "authors": "Xiao-Shan Gao, Shang-Ching Chou",
+    "year": "1998",
+    "venue": "Comput.-Aided Des.",
+    "url": "https://doi.org/10.1016/S0010-4485(97)00055-9",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 106,
+    "key": "schreck2019constructibility",
+    "title": "Using jointly geometry and algebra to determine RC-constructibility",
+    "authors": "P. Schreck, P. Mathis",
+    "year": "2019",
+    "venue": "J. Symb. Comput.",
+    "url": "https://doi.org/10.1016/j.jsc.2018.04.006",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 107,
+    "key": "cn043",
+    "title": "GeoUni: A Unified Model for Generating Geometry Diagrams, Problems and Problem Solutions",
+    "authors": "Jo-Ku Cheng, Zeren Zhang, Ran Chen, Jingyang Deng, Ziran Qin, Jinwen Ma",
+    "year": "2025",
+    "venue": "Proc. 33rd ACM Int. Conf. Multimedia (MM)",
+    "url": "https://doi.org/10.1145/3746027.3754965",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 108,
+    "key": "mgpsG088",
+    "title": "Open Eyes, Then Reason: Fine-grained Visual Mathematical Understanding in MLLMs",
+    "authors": "Shan Zhang, Aotian Chen, Yanpeng Sun, Jindong Gu, Yi-Yu Zheng, Piotr Koniusz, Kai Zou, Anton van den Hengel, Yuan Xue",
+    "year": "2025",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2501.06430",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 109,
+    "key": "cn175",
+    "title": "GeomVerse: A Systematic Evaluation of Large Models for Geometric Reasoning",
+    "authors": "Mehran Kazemi, Hamidreza Alvari, Ankit Anand, Jialin Wu, Xi Chen, Radu Soricut",
+    "year": "2024",
+    "venue": "ICML Workshop on AI for Math (AI4MATH)",
+    "url": "https://openreview.net/forum?id=1AUbiBrOF1",
+    "categories": [
+      "methods",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 110,
+    "key": "wang2023selfconsistency",
+    "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+    "authors": "Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc V. Le, Ed H. Chi, Sharan Narang, Aakanksha Chowdhery, Denny Zhou",
+    "year": "2023",
+    "venue": "Proc. 11th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://openreview.net/pdf?id=1PL1NIMMrw",
+    "categories": [
+      "methods",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 111,
+    "key": "mgpsG024",
+    "title": "UniMath: A Foundational and Multimodal Mathematical Reasoner",
+    "authors": "Zhenwen Liang, Tianyu Yang, Jipeng Zhang, Xiangliang Zhang",
+    "year": "2023",
+    "venue": "Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP)",
+    "url": "https://doi.org/10.18653/v1/2023.emnlp-main.440",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 112,
+    "key": "cn073",
+    "title": "GAPS: Geometry-Aware Problem Solver",
+    "authors": "Jiaxin Zhang, Yinghui Jiang, Yashar Moshfeghi",
+    "year": "2024",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2401.16287",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 113,
+    "key": "cn121",
+    "title": "UniGeo: Unifying Geometry Logical Reasoning via Reformulating Mathematical Expression",
+    "authors": "Jiaqi Chen, Tong Li, Jinghui Qin, Pan Lu, Liang Lin, Chongyu Chen, Xiaodan Liang",
+    "year": "2022",
+    "venue": "Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP)",
+    "url": "https://doi.org/10.18653/v1/2022.emnlp-main.218",
+    "categories": [
+      "methods",
+      "training",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 114,
+    "key": "mgpsG049",
+    "title": "Maths: Multimodal Transformer-Based Human-Readable Solver",
+    "authors": "Yicheng Pan, Zhenrong Zhang, Jiefeng Ma, Pengfei Hu, Jun Du, Qing Wang, Jianshu Zhang, Dan Liu, Si Wei",
+    "year": "2024",
+    "venue": "Proc. IEEE Int. Conf. Multimedia Expo (ICME)",
+    "url": "https://doi.org/10.1109/icme57554.2024.10687434",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 115,
+    "key": "cn039",
+    "title": "Look-Back: Implicit Visual Re-focusing in MLLM Reasoning",
+    "authors": "Shuo Yang, Yuwei Niu, Yuyang Liu, Yang Ye, Bin Lin, Li Yuan",
+    "year": "2026",
+    "venue": "Proc. AAAI Conf. Artif. Intell.",
+    "url": "https://doi.org/10.1609/aaai.v40i14.38154",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 116,
+    "key": "cn038",
+    "title": "MINT-CoT: Enabling Interleaved Visual Tokens in Mathematical Chain-of-Thought Reasoning",
+    "authors": "Xinyan Chen, Renrui Zhang, Dongzhi JIANG, Aojun Zhou, Shilin Yan, Weifeng Lin, Hongsheng Li",
+    "year": "2025",
+    "venue": "Adv. Neural Inf. Process. Syst.",
+    "url": "https://doi.org/10.52202/085713-2324",
+    "categories": [
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 117,
+    "key": "cn044",
+    "title": "Learning Where Outcomes Change: Credit-Addressable Reasoning for Multimodal Geometry",
+    "authors": "Jiani Guo, Junjie Wang, Jie Wu, Pengxiang Zhao, Dongdong Zhang, Shaohan Huang, Yujiu Yang, Furu Wei",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2608.30457",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 118,
+    "key": "mgpsG102",
+    "title": "Auxiliary Clues Aware's Geometry Problem Solving",
+    "authors": "Qigong Lei, Qingsong Wang, Wang Lin, Qianyi Yang, Chang Yao, Jingyuan Chen",
+    "year": "2026",
+    "venue": "Adv. Neural Inf. Process. Syst.",
+    "url": "https://arxiv.org/abs/2611.30617",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 119,
+    "key": "cn155",
+    "title": "Geoint-R1: Formalizing Multimodal Geometric Reasoning with Dynamic Auxiliary Constructions",
+    "authors": "Jingxuan Wei, Caijun Jia, Qi Chen, Honghao He, Linzhuang Sun, Conghui He, Lijun Wu, Bihui Yu, Cheng Tan",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "url": "https://arxiv.org/abs/2508.03173",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 120,
+    "key": "cn134",
+    "title": "GeoMathCode: Understanding Interleaved Math-Code Reasoning for Geometry Problem Solving",
+    "authors": "Yingji Zhang, Yong Dai, André Freitas",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2605.25384",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 121,
+    "key": "cn042",
+    "title": "MathCanvas: Intrinsic Visual Chain-of-Thought for Multimodal Mathematical Reasoning",
+    "authors": "Weikang Shi, Aldrich Yu, Rongyao Fang, Houxing Ren, Ke Wang, Aojun Zhou, Changyao Tian, Xinyu Fu, Yuxuan Hu, Zimu Lu, Linjiang Huang, Si Liu, Rui Liu, Hongsheng Li",
+    "year": "2026",
+    "venue": "Proc. 64th Annu. Meeting Assoc. Comput. Linguist. (ACL), vol. 1, Long Papers",
+    "url": "https://doi.org/10.18653/v1/2026.acl-long.1287",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 122,
+    "key": "cn154",
+    "title": "Beyond Generation and Accuracy: Diagnosing and Enhancing Visual Chain-of-Thought for Geometry Problem Solving",
+    "authors": "Zhitong Dong, Jicai Pan, Yingguo Gao, Jingting Ding, Hao Chen, Jinjie Gu",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2609.12606",
+    "categories": [
+      "methods",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 123,
+    "key": "cn030",
+    "title": "Diagram Formalization Enhanced Multi-Modal Geometry Problem Solver",
+    "authors": "Zeren Zhang, Jo-Ku Cheng, Jingyang Deng, Lu Tian, Jinwen Ma, Ziran Qin, Xiaokai Zhang, Na Zhu, Tuo Leng",
+    "year": "2025",
+    "venue": "Proc. IEEE Int. Conf. Acoust., Speech Signal Process. (ICASSP)",
+    "url": "https://doi.org/10.1109/icassp49660.2025.10889286",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 124,
+    "key": "mgpsG149",
+    "title": "Structured Multimodal Reasoning for Solving Geometry Word Problems using Large Language Models: An Experimental Evaluation",
+    "authors": "Archana Boob, Mansi A Radke",
+    "year": "2025",
+    "venue": "Proc. 8th Artif. Intell. Cloud Comput. Conf.",
+    "url": "https://doi.org/10.1145/3789982.3789995",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 125,
+    "key": "mgpsG147",
+    "title": "Solving Geometry Problems: A Text–Formula–Image Multimodal Parsing and Fusion Model",
+    "authors": "Pengpeng Jian, Zongxiang Song, Ting Song, Yanli Wang",
+    "year": "2026",
+    "venue": "Symmetry",
+    "url": "https://doi.org/10.3390/sym18050821",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 126,
+    "key": "mgpsG027",
+    "title": "Describe-then-Reason: Improving Multimodal Mathematical Reasoning through Visual Comprehension Training",
+    "authors": "Mengzhao Jia, Zhihan Zhang, Wenhao Yu, Fangkai Jiao, Meng Jiang",
+    "year": "2024",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2404.14604",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 127,
+    "key": "cn035",
+    "title": "Geo-LLaVA: A Large Multi-Modal Model for Solving Geometry Math Problems with Meta In-Context Learning",
+    "authors": "Shihao Xu, Yiyang Luo, Wei Shi",
+    "year": "2024",
+    "venue": "Proc. 2nd Workshop Large Generative Models Meet Multimodal Appl.",
+    "url": "https://doi.org/10.1145/3688866.3689124",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 128,
+    "key": "cn186",
+    "title": "Improving Multimodal LLMs Ability In Geometry Problem Solving, Reasoning, And Multistep Scoring",
+    "authors": "Avinash Anand, Raj Jaiswal, Abhishek Dharmadhikari, Atharva Marathe, Harsh Parimal Popat, Harshil Mital, Kritarth Prasad, Rajiv Ratn Shah, Roger Zimmermann",
+    "year": "2024",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2412.00846",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 129,
+    "key": "cn216",
+    "title": "Answering Cross-Dimensional Geometric Visual Questions by Multi-constraint Spatial Reasoning",
+    "authors": "Dongling Li, Qi Chen, Jianxing Yu, Hanjiang Lai, Yanghui Rao, Wenqing Chen, Jian Yin",
+    "year": "2026",
+    "venue": "Findings Assoc. Comput. Linguist. (ACL)",
+    "url": "https://doi.org/10.18653/v1/2026.findings-acl.1656",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 130,
+    "key": "geoqwen2024",
+    "title": "Geo-Qwen: A Geometry Problem-Solving Method Based on Generative Large Language Models and Heuristic Reasoning",
+    "authors": "Yan Shengyuan, Zhong Xiuqin",
+    "year": "2024",
+    "venue": "Proc. 21st Int. Comput. Conf. Wavelet Active Media Technol. Inf. Process. (ICCWAMTIP)",
+    "url": "https://doi.org/10.1109/iccwamtip64812.2024.10873683",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 131,
+    "key": "cn040",
+    "title": "ViRC: Enhancing Visual Interleaved Mathematical CoT with Reason Chunking",
+    "authors": "Lihong Wang, Liangqi Li, Weiwei Feng, Jiamin Wu, Changtao Miao, Tieru Wu, Rui Ma, Bo Zhang, Zhe Li",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "url": "https://arxiv.org/abs/2512.14654",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 132,
+    "key": "cn099",
+    "title": "Visual Sketchpad: Sketching as a Visual Chain of Thought for Multimodal Language Models",
+    "authors": "Yushi Hu, Weijia Shi, Xingyu Fu, Dan Roth, Mari Ostendorf, Luke Zettlemoyer, Noah Smith, Ranjay Krishna",
+    "year": "2024",
+    "venue": "Adv. Neural Inf. Process. Syst.",
+    "url": "https://doi.org/10.52202/079017-4423",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 133,
+    "key": "cn100",
+    "title": "CodePlot-CoT: Mathematical Visual Reasoning by Thinking with Code-Driven Images",
+    "authors": "Chengqi Duan, Kaiyue Sun, Rongyao Fang, Manyuan Zhang, Yan Feng, Ying Luo, Yufang Liu, Ke Wang, Peng Pei, Xunliang Cai, Hongsheng Li, Yi Ma, Xihui Liu",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR), Findings",
+    "url": "https://doi.org/10.1109/cvprf71909.2026.00918",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 134,
+    "key": "cn153",
+    "title": "GeometryZero: Advancing Geometry Solving via Group Contrastive Policy Optimization",
+    "authors": "Yikun Wang, Yibin Wang, Dianyi Wang, Zimian Peng, Qipeng Guo, Dacheng Tao, Jiaqi Wang",
+    "year": "2026",
+    "venue": "Findings Assoc. Comput. Linguist. (ACL)",
+    "url": "https://doi.org/10.18653/v1/2026.findings-acl.1392",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 135,
+    "key": "cn139",
+    "title": "How RL Unlocks the Aha Moment in Geometric Interleaved Reasoning",
+    "authors": "Xiangxiang Zhang, Caijun Jia, Siyuan Li, He Dingyu, Xiya Xiong, Zheng Sun, Honghao He, Yuchen Wu, Bihui Yu, Linzhuang Sun, Cheng Tan, Jingxuan Wei",
+    "year": "2026",
+    "venue": "Proc. Int. Conf. Mach. Learn. (ICML)",
+    "url": "https://arxiv.org/abs/2603.01070",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 136,
+    "key": "cn047",
+    "title": "MM-Verify: Enhancing Multimodal Reasoning with Chain-of-Thought Verification",
+    "authors": "Linzhuang Sun, Hao Liang, Jingxuan Wei, Bihui Yu, Tianpeng Li, Fan Yang, Zenan Zhou, Wentao Zhang",
+    "year": "2025",
+    "venue": "Proc. 63rd Annu. Meeting Assoc. Comput. Linguist. (ACL), vol. 1, Long Papers",
+    "url": "https://doi.org/10.18653/v1/2025.acl-long.689",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 137,
+    "key": "cn045",
+    "title": "VisualPRM400K: An Effective Dataset for Training Multimodal Process Reward Models",
+    "authors": "Weiyun Wang, Zhangwei Gao, Lianjie Chen, Zhe Chen, Jinguo Zhu, Xiangyu Zhao, Yangzhou Liu, Yue Cao, Shenglong Ye, Xizhou Zhu, Lewei Lu, Haodong Duan, Yu Qiao, Jifeng Dai, Wenhai Wang",
+    "year": "2026",
+    "venue": "Proc. 14th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d68b4e80fd0dd8ac72092b3acd418f75-Abstract-Conference.html",
+    "categories": [
+      "methods",
+      "training",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 138,
+    "key": "cn046",
+    "title": "Unlocking Multimodal Mathematical Reasoning via Process Reward Model",
+    "authors": "Ruilin Luo, Zhuofan Zheng, Lei Wang, Yifan Wang, Xinzhe Ni, Zicheng Lin, Songtao Jiang, Yiyao Yu, Chufan Shi, Ruihang Chu, Jin zeng, Yujiu Yang",
+    "year": "2025",
+    "venue": "Adv. Neural Inf. Process. Syst.",
+    "url": "https://doi.org/10.52202/085713-1664",
+    "categories": [
+      "methods",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 139,
+    "key": "cn034",
+    "title": "LLaVA-CoT: Let Vision Language Models Reason Step-by-Step",
+    "authors": "Guowei Xu, Peng Jin, Ziang Wu, Hao Li, Yibing Song, Lichao Sun, Li Yuan",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)",
+    "url": "https://doi.org/10.1109/iccv51701.2025.00202",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 140,
+    "key": "mgpsG090",
+    "title": "PRM-BAS: Enhancing Multimodal Reasoning through PRM-guided Beam Annealing Search",
+    "authors": "Pengfei Hu, Zhenrong Zhang, Qikai Chang, Shuhang Liu, Jiefeng Ma, Jun Du, Jianshu Zhang, Quan Liu, Jianqing Gao, Feng Ma, Qingfeng Liu",
+    "year": "2025",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2504.10222",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 141,
+    "key": "cn048",
+    "title": "GM-PRM: A Generative Multimodal Process Reward Model for Multimodal Mathematical Reasoning",
+    "authors": "Jianghangfan Zhang, Yibo Yan, Kening Zheng, Xin Zou, Song Dai, Xuming Hu",
+    "year": "2026",
+    "venue": "Proc. 4th Workshop Adv. Lang. Vis. Res. (ALVR)",
+    "url": "https://doi.org/10.18653/v1/2026.alvr-main.11",
+    "categories": [
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 142,
+    "key": "cn055",
+    "title": "Solving Algebraic Problems with Geometry Diagrams Using Syntax-Semantics Diagram Understanding",
+    "authors": "Litian Huang, Xinguo Yu, Lei Niu, Zihan Feng",
+    "year": "2023",
+    "venue": "Comput. Mater. Contin.",
+    "url": "https://doi.org/10.32604/cmc.2023.041206",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 143,
+    "key": "cn004",
+    "title": "Hilbert-Geo: Solving Solid Geometric Problems by Neural-Symbolic Reasoning",
+    "authors": "Ruoran Xu, Haoyu Cheng, Bin Dong, Qiufeng Wang",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "url": "https://arxiv.org/abs/2605.16385",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 144,
+    "key": "cn094",
+    "title": "EuclidNet: Deep Visual Reasoning for Constructible Problems in Geometry",
+    "authors": "Man Fai Wong, Xintong Qi, Chee Wei Tan",
+    "year": "2023",
+    "venue": "Adv. Artif. Intell. Mach. Learn.",
+    "url": "https://doi.org/10.54364/AAIML.2023.1152",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 145,
+    "key": "cn064",
+    "title": "An Augmented Benchmark Dataset for Geometric Question Answering through Dual Parallel Text Encoding",
+    "authors": "Jie Cao, Jing Xiao",
+    "year": "2022",
+    "venue": "Proc. 29th Int. Conf. Comput. Linguist. (COLING)",
+    "url": "https://aclanthology.org/2022.coling-1.130/",
+    "categories": [
+      "methods",
+      "training",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 146,
+    "key": "cn065",
+    "title": "A Multi-Modal Neural Geometric Solver with Textual Clauses Parsed from Diagram",
+    "authors": "Ming-Liang Zhang, Fei Yin, Cheng-Lin Liu",
+    "year": "2023",
+    "venue": "Proc. 32nd Int. Joint Conf. Artif. Intell. (IJCAI)",
+    "url": "https://doi.org/10.24963/ijcai.2023/376",
+    "categories": [
+      "methods",
+      "training",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 147,
+    "key": "cn071",
+    "title": "A geometric neural solving method based on a diagram text information fusion analysis",
+    "authors": "Bin Ma, Pengpeng Jian, Cong Pan, Yanli Wang, Wei Ma",
+    "year": "2024",
+    "venue": "Sci. Rep.",
+    "url": "https://doi.org/10.1038/s41598-024-83287-6",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 148,
+    "key": "cn116",
+    "title": "Solving Geometry Problems via Feature Learning and Contrastive Learning of Multimodal Data",
+    "authors": "Pengpeng Jian, Fucheng Guo, Yanli Wang, Yang Li",
+    "year": "2023",
+    "venue": "Comput. Model. Eng. Sci.",
+    "url": "https://doi.org/10.32604/cmes.2023.023243",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 149,
+    "key": "mgpsG145",
+    "title": "Semantic-Driven Cross-Attention Fusion for Enhanced Geometric Problem Solving",
+    "authors": "Pengpeng Jian, Lei Wu, Feng Chen, Weiwei Sun",
+    "year": "2026",
+    "venue": "IEEE Access",
+    "url": "https://doi.org/10.1109/access.2026.3721548",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 150,
+    "key": "cn069",
+    "title": "GeoX: Geometric Problem Solving Through Unified Formalized Vision-Language Pre-training",
+    "authors": "Renqiu Xia, mingsheng li, Hancheng Ye, Wenjie Wu, Hongbin Zhou, Jiakang Yuan, Tianshuo Peng, Xinyu Cai, Xiangchao Yan, Bin Wang, Conghui He, Botian Shi, Tao Chen, Junchi Yan, Bo Zhang",
+    "year": "2025",
+    "venue": "Proc. 13th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/2722a0ccf6acfe3d144fdbb0dedd80b5-Abstract-Conference.html",
+    "categories": [
+      "methods",
+      "training",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 151,
+    "key": "mgpsG142",
+    "title": "Reasoning step by step via a neural-symbolic geometry problem solver",
+    "authors": "Yaxian Wang, Bifan Wei, Yinghong Ma, Xudong Jiang, Henghui Ding, Zhongmin Cai, Jun Liu",
+    "year": "2026",
+    "venue": "Pattern Recognit.",
+    "url": "https://doi.org/10.1016/j.patcog.2025.112261",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 152,
+    "key": "mgpsG053",
+    "title": "Reason-and-Execute Prompting: Enhancing Multi-Modal Large Language Models for Solving Geometry Questions",
+    "authors": "Xiuliang Duan, Dating Tan, Liangda Fang, Yuyu Zhou, Chaobo He, Ziliang Chen, Lusheng Wu, Guanliang Chen, Zhiguo Gong, Weiqi Luo, Quanlong Guan",
+    "year": "2024",
+    "venue": "Proc. 32nd ACM Int. Conf. Multimedia (MM)",
+    "url": "https://doi.org/10.1145/3664647.3681484",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 153,
+    "key": "cn110",
+    "title": "Bridging Formal Language with Chain-of-Thought Reasoning to Geometry Problem Solving",
+    "authors": "Tianyun Yang, Yunwen Li, Ziniu Li, Zhihang Lin, Ruoyu Sun, Tian Ding",
+    "year": "2026",
+    "venue": "Trans. Mach. Learn. Res.",
+    "url": "https://openreview.net/forum?id=6eaWuhhdi8",
+    "categories": [
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 154,
+    "key": "mgpsG076",
+    "title": "GNS: Solving Plane Geometry Problems by Neural-Symbolic Reasoning with Multi-Modal LLMs",
+    "authors": "Maizhen Ning, Zihao Zhou, Qiufeng Wang, Xiaowei Huang, Kaizhu Huang",
+    "year": "2025",
+    "venue": "Proc. AAAI Conf. Artif. Intell.",
+    "url": "https://doi.org/10.1609/aaai.v39i23.34679",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 155,
+    "key": "mgpsG097",
+    "title": "VisuoThink: Empowering LVLM Reasoning with Multimodal Tree Search",
+    "authors": "Yikun Wang, Siyin Wang, Qinyuan Cheng, Zhaoye Fei, Liang Ding, Qipeng Guo, Dacheng Tao, Xipeng Qiu",
+    "year": "2025",
+    "venue": "Proc. 63rd Annu. Meeting Assoc. Comput. Linguist. (ACL), vol. 1, Long Papers",
+    "url": "https://doi.org/10.18653/v1/2025.acl-long.1053",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 156,
+    "key": "cn025",
+    "title": "GeoDANO: Geometric VLM with Domain Agnostic Vision Encoder",
+    "authors": "Seunghyuk Cho, Zhenyue Qin, Yang Liu, Youngbin Choi, Seungbeom Lee, Dongwoo Kim",
+    "year": "2025",
+    "venue": "Findings Assoc. Comput. Linguist. (EMNLP)",
+    "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.414",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 157,
+    "key": "cn072",
+    "title": "Learning to Solve Geometry Problems via Simulating Human Dual-Reasoning Process",
+    "authors": "Tong Xiao, Jiayu Liu, Zhenya Huang, Jinze Wu, Jing Sha, Shijin Wang, Enhong Chen",
+    "year": "2024",
+    "venue": "Proc. 33rd Int. Joint Conf. Artif. Intell. (IJCAI)",
+    "url": "https://doi.org/10.24963/ijcai.2024/725",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 158,
+    "key": "cn122",
+    "title": "KG-HoT: Knowledge-Grounded Hybrid Chain-of-Thought for Geometry Problem Solving",
+    "authors": "Meihuizi Jia, Hongyan Ran, Shanshan Li",
+    "year": "2026",
+    "venue": "Comput. Mater. Contin.",
+    "url": "https://doi.org/10.32604/cmc.2026.080333",
+    "categories": [
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 159,
+    "key": "cn114",
+    "title": "Beyond Symbolic Solving: Multi Chain-of-Thought Voting for Geometric Reasoning in Large Language Models",
+    "authors": "Md. Abu Bakor Siddique, Shahrin Hossain, Sadman Ahmed Siam, Syed Rifat Raiyan, Hasan Mahmud, Md Kamrul Hasan",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2604.00890",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 160,
+    "key": "cn123",
+    "title": "Reactivating Test-Time Scaling for Plane Geometry Problem Solving",
+    "authors": "Xiaoqiang Kang, Shengen Wu, Maizhen Ning, Xiaobo Jin, Kaizhu Huang, Yutao Yue, Xiaowei Huang, Qiufeng Wang",
+    "year": "2026",
+    "venue": "Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP)",
+    "url": "https://doi.org/10.18653/2026.emnlp-main.487",
+    "categories": [
+      "methods",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 161,
+    "key": "cn096",
+    "title": "GeoSketch: A Neural-Symbolic Approach to Geometric Multimodal Reasoning with Auxiliary Line Construction and Affine Transformation",
+    "authors": "Shichao Weng, Zhiqiang Wang, Yuhua Zhou, Rui Lu, Ting Liu, Zhiyang Teng, Xiaozhang Liu, Hanmeng Liu",
+    "year": "2025",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2509.22460",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 162,
+    "key": "cn097",
+    "title": "MetaReason: Precise Interleaved Multimodal Reasoning via Editing Meta Information for Solving Geometry Problems",
+    "authors": "Penghao Yin, Haomin Wang, Qihong Tang, Xiaoye Qu, Hongjie Zhang, Xiao-Ping Zhang",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2608.15006",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 163,
+    "key": "cn093",
+    "title": "Learning to Solve Geometric Construction Problems from Images",
+    "authors": "Jaroslav Macke, Jiri Sedlar, Miroslav Olsak, Josef Urban, Josef Sivic",
+    "year": "2021",
+    "venue": "Proc. Int. Conf. Intell. Comput. Math. (CICM)",
+    "url": "https://doi.org/10.1007/978-3-030-81097-9_14",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 164,
+    "key": "cn192",
+    "title": "GeoBuildBench: A Benchmark for Interactive and Executable Geometry Construction from Natural Language",
+    "authors": "Jinwoong Kim, Rui Yang, Huishuai Zhang",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2605.13167",
+    "categories": [
+      "methods",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 165,
+    "key": "cn098",
+    "title": "Draw2Think: Harnessing Geometry Reasoning through Constraint Engine Interaction",
+    "authors": "Juncheng Hu, Jiawei Du, Xin Zhang, Joey Tianyi Zhou",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2605.20743",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 166,
+    "key": "cn056",
+    "title": "Interpretable Geometry Problem Solving Using Improved RetinaNet and Graph Convolutional Network",
+    "authors": "Pengpeng Jian, Fucheng Guo, Cong Pan, Yanli Wang, Yangrui Yang, Yang Li",
+    "year": "2023",
+    "venue": "Electronics",
+    "url": "https://doi.org/10.3390/electronics12224578",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 167,
+    "key": "cn086",
+    "title": "Non-Parametric Structural Priors for Geometry Theorem Prediction",
+    "authors": "Junbo Zhao, Ting Zhang, Can Li, Wei He, Jingdong Wang, Hua Huang",
+    "year": "2026",
+    "venue": "Proc. Int. Conf. Mach. Learn. (ICML)",
+    "url": "https://arxiv.org/abs/2603.04852",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 168,
+    "key": "cn077",
+    "title": "GeoDRL: A Self-Learning Framework for Geometry Problem Solving using Reinforcement Learning in Deductive Reasoning",
+    "authors": "Shuai Peng, Di Fu, Yijun Liang, Liangcai Gao, Zhi Tang",
+    "year": "2023",
+    "venue": "Findings Assoc. Comput. Linguist. (ACL)",
+    "url": "https://doi.org/10.18653/v1/2023.findings-acl.850",
+    "categories": [
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 169,
+    "key": "cn080",
+    "title": "FGeo-DRL: Deductive Reasoning for Geometric Problems through Deep Reinforcement Learning",
+    "authors": "Jia Zou, Xiaokai Zhang, Yiming He, Na Zhu, Tuo Leng",
+    "year": "2024",
+    "venue": "Symmetry",
+    "url": "https://doi.org/10.3390/sym16040437",
+    "categories": [
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 170,
+    "key": "cn084",
+    "title": "Hologram Reasoning for Solving Algebra Problems with Geometry Diagrams",
+    "authors": "Litian Huang, Xinguo Yu, Feng Xiong, Bin He, Shengbing Tang, Jiawen Fu",
+    "year": "2024",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2408.10592",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 171,
+    "key": "cn083",
+    "title": "E-GPS: Explainable Geometry Problem Solving via Top-Down Solver and Bottom-Up Generator",
+    "authors": "Wenjun Wu, Lingling Zhang, Jun Liu, Xi Tang, Yaxian Wang, Shaowei Wang, Qianying Wang",
+    "year": "2024",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "url": "https://doi.org/10.1109/cvpr52733.2024.01312",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 172,
+    "key": "cn081",
+    "title": "FGeo-ISRL: A MCTS-Enhanced Deep Reinforcement Learning System for Plane Geometry Problem-Solving via Inverse Search",
+    "authors": "Yang Li, Xiaokai Zhang, Cheng Qin, Zhengyu Hu, Tuo Leng",
+    "year": "2026",
+    "venue": "Symmetry",
+    "url": "https://doi.org/10.3390/sym18040628",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 173,
+    "key": "cn082",
+    "title": "A Hybrid Framework for Automated Geometric Problem-Solving by Integrating Formal Symbolic Systems and Deep Learning",
+    "authors": "Zhengyu Hu, Xiaokai Zhang, Cheng Qin, Yang Li, Tuo Leng",
+    "year": "2026",
+    "venue": "Symmetry",
+    "url": "https://doi.org/10.3390/sym18040592",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 174,
+    "key": "cn085",
+    "title": "Agentic Geometry Problem Solving via Human-like Parallel Bidirectional Reasoning",
+    "authors": "Xiaokai Zhang, Ruiqing Xia, Liang Chen, Zhenhai Sun, Yuchang Yang, Tuo Leng",
+    "year": "2026",
+    "venue": "Adv. Neural Inf. Process. Syst.",
+    "url": "https://neurips.cc/virtual/2026/poster/148892",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 175,
+    "key": "cn090",
+    "title": "Seed-Prover: Deep and Broad Reasoning for Automated Theorem Proving",
+    "authors": "Luoxin Chen, Jinming Gu, Liankai Huang, Wenhao Huang, Zhicheng Jiang, Allan Jie, Xiaoran Jin, Xing Jin, Chenggang Li, Kaijing Ma, Cheng Ren, Jiawei Shen, Wenlei Shi, Tong Sun, He Sun, Jiahui Wang, Siran Wang, Zhihong Wang, Chenrui Wei, Shufa Wei, Yonghui Wu, Yuchen Wu, Yihang Xia, Huajian Xin, Fan Yang, Huaiyuan Ying, Hongyi Yuan, Zheng Yuan, Tianyang Zhan, Chi Zhang, Yue Zhang, Ge Zhang, Tianyun Zhao, Jianqiu Zhao, Yichi Zhou, Thomas Hanwen Zhu",
+    "year": "2025",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2507.23726",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 176,
+    "key": "cn092",
+    "title": "Achieving Olympia-Level Geometry Large Language Model Agent via Complexity Boosting Reinforcement Learning",
+    "authors": "Haiteng Zhao, Junhao Shen, Yiming Zhang, Songyang Gao, Kuikun Liu, Tianyou Ma, Fan Zheng, Dahua Lin, Wenwei Zhang, Kai Chen",
+    "year": "2026",
+    "venue": "Proc. 14th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4036b46c4ce009433cf739a777d43db0-Abstract-Conference.html",
+    "categories": [
+      "methods",
+      "training"
+    ]
+  },
+  {
+    "number": 177,
+    "key": "cn107",
+    "title": "Dense Neuro-Symbolic Reasoning in a Unified Geometry State",
+    "authors": "Ruoran Xu, Wending Gao, Haoyu Cheng, Xiaoqiang Kang, Qiufeng Wang",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2610.04280",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 178,
+    "key": "cn091",
+    "title": "GenesisGeo: Technical Report",
+    "authors": "Minfeng Zhu, Zi Wang, Sizhe Ji, Zhengtong Du, Shengqiang Tai, Junming Ke, Xiao Deng, Zanlang Yin, Xiuqi Huang, Heyu Wang, Wei Chen",
+    "year": "2025",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2509.21896",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 179,
+    "key": "cn089",
+    "title": "Proposing and solving olympiad geometry with guided tree search",
+    "authors": "Chi Zhang, Jiajun Song, Siyu Li, Yitao Liang, Yuxi Ma, Wei Wang, Yixin Zhu, Song-Chun Zhu",
+    "year": "2026",
+    "venue": "Nat. Mach. Intell.",
+    "url": "https://doi.org/10.1038/s42256-025-01164-x",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 180,
+    "key": "mgpsG018",
+    "title": "Geometry Problem Solving Based on Counter-Factual Evolutionary Reasoning",
+    "authors": "Bing Song, Gang Xiong, Zhen Shen, Fenghua Zhu, Yisheng Lv, Peijun Ye",
+    "year": "2023",
+    "venue": "Proc. 19th IEEE Int. Conf. Autom. Sci. Eng. (CASE)",
+    "url": "https://doi.org/10.1109/case56687.2023.10260539",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 181,
+    "key": "cn111",
+    "title": "Enhancing the Geometric Problem-Solving Ability of Multimodal LLMs via Symbolic-Neural Integration",
+    "authors": "Yicheng Pan, Zhenrong Zhang, Pengfei Hu, Jiefeng Ma, Jun Du, Jianshu Zhang, Quan Liu, Jianqing Gao, Feng Ma",
+    "year": "2025",
+    "venue": "Proc. 33rd ACM Int. Conf. Multimedia (MM)",
+    "url": "https://doi.org/10.1145/3746027.3754571",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 182,
+    "key": "cn106",
+    "title": "Verifiable Geometry Problem Solving: Solver-Driven Autoformalization and Theorem Proposing",
+    "authors": "Can Li, Ting Zhang, Junbo Zhao, Hua Huang",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2606.27926",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 183,
+    "key": "cn108",
+    "title": "Reliable Proof Generation with LLMs via Analogical Retrieval and Symbolic Verification: A Case Study in Euclidean Geometry",
+    "authors": "Oren Sultan, Eitan Stern, Dafna Shahaf",
+    "year": "2026",
+    "venue": "Findings Assoc. Comput. Linguist. (EMNLP)",
+    "url": "https://doi.org/10.18653/2026.findings-emnlp.501",
+    "categories": [
+      "methods"
+    ]
+  },
+  {
+    "number": 184,
+    "key": "cn115",
+    "title": "GeoRE: A Relation Extraction Dataset for Chinese Geometry Problems",
+    "authors": "Wei Yu, Mengzhu Wang, Xiaodong Wang, Xun Zhou, Yongfu Zha, Yongjian Zhang, Shuyu Miao, Jingdong Liu",
+    "year": "2021",
+    "venue": "Proc. NeurIPS Workshop Math AI Educ.",
+    "url": "https://mathai4ed.github.io/papers/papers/paper_6.pdf",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 185,
+    "key": "zhang2025geofm",
+    "title": "GeoFM: Enhancing Geometric Reasoning of MLLMs via Synthetic Data Generation through Formal Language",
+    "authors": "Yuhao Zhang, Dingxin Hu, Tinghao Yu, Hao Liu, Yiting Liu",
+    "year": "2025",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2510.27448",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 186,
+    "key": "cn188",
+    "title": "FGeo-Eval: Evaluation System for Plane Geometry Problem Solving",
+    "authors": "Qike Huang, Xiaokai Zhang, Na Zhu, Fangzhen Zhu, Tuo Leng",
+    "year": "2025",
+    "venue": "Symmetry",
+    "url": "https://doi.org/10.3390/sym17060902",
+    "categories": [
+      "training",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 187,
+    "key": "cn118",
+    "title": "AutoGeo: Automating Geometric Image Dataset Creation for Enhanced Geometry Understanding",
+    "authors": "Zihan Huang, Tao Wu, Wang Lin, Shengyu Zhang, Jingyuan Chen, Fei Wu",
+    "year": "2025",
+    "venue": "IEEE Trans. Multimedia",
+    "url": "https://doi.org/10.1109/tmm.2025.3557720",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 188,
+    "key": "cn129",
+    "title": "Theorem-Validated Reverse Chain-of-Thought Problem Generation for Geometric Reasoning",
+    "authors": "Deng Linger, Linghao Zhu, Yuliang Liu, Yu Wang, Qunyi Xie, Jingjing Wu, Gang Zhang, Yingying Zhu, Xiang Bai",
+    "year": "2025",
+    "venue": "Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP)",
+    "url": "https://doi.org/10.18653/v1/2025.emnlp-main.38",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 189,
+    "key": "cn124",
+    "title": "TrustGeoGen: Formal-Verified Data Engine for Trustworthy Multi-modal Geometric Problem Solving",
+    "authors": "Daocheng Fu, Jianlong Chen, Renqiu Xia, Zijun Chen, Qi Liu, Yuan Feng, Hongbin Zhou, Renrui Zhang, Shiyang Feng, Peng Gao, Hongyuan Zha, Junchi Yan, Botian Shi, Yu Qiao, Bo Zhang",
+    "year": "2025",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2504.15780",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 190,
+    "key": "cn132",
+    "title": "VeriGeo: Controllable Geometry Question Generation with Numerical and Analytical Verification",
+    "authors": "Xiaoxian Duan, Zequn Liu, Yingce Xia",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2606.14176",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 191,
+    "key": "cn119",
+    "title": "GeoThought: A Dataset for Enhancing Mathematical Geometry Reasoning in Vision-Language Models",
+    "authors": "Nannan Shi, Chuanyu Qin, Shipeng Song, Man Luo",
+    "year": "2025",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2510.21881",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 192,
+    "key": "cn141",
+    "title": "Math-PUMA: Progressive Upward Multimodal Alignment to Enhance Mathematical Reasoning",
+    "authors": "Wenwen Zhuang, Xin Huang, Xiantao Zhang, Jin Zeng",
+    "year": "2025",
+    "venue": "Proc. AAAI Conf. Artif. Intell.",
+    "url": "https://doi.org/10.1609/aaai.v39i24.34815",
+    "categories": [
+      "training",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 193,
+    "key": "cn142",
+    "title": "Visual-Advantage On-Policy Distillation for Vision-Language Models",
+    "authors": "Ruiqi Liu, Xiaolei Lv, Gengsheng Li, Ximo Zhu, Zhiheng Wang, Zhengbo Zhang, Junkai Chen, Zhiheng Li, Bo Li, Jun Gao, Shu Wu",
+    "year": "2026",
+    "venue": "Adv. Neural Inf. Process. Syst.",
+    "url": "https://neurips.cc/virtual/2026/poster/149701",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 194,
+    "key": "cn144",
+    "title": "Enhancing Geometric Perception in VLMs via Translator-Guided Reinforcement Learning",
+    "authors": "Hao Yu, Shuning Jia, Guanghao Li, Wenhao Jiang, Chun Yuan",
+    "year": "2026",
+    "venue": "Proc. 14th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b2d4051f03a7038a2771dfbbe5c7b54e-Abstract-Conference.html",
+    "categories": [
+      "training",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 195,
+    "key": "cn145",
+    "title": "Why Vision Language Models Struggle with Visual Arithmetic? Towards Enhanced Chart and Geometry Understanding",
+    "authors": "Kung-Hsiang Huang, Can Qin, Haoyi Qiu, Philippe Laban, Shafiq Joty, Caiming Xiong, Chien-Sheng Wu",
+    "year": "2025",
+    "venue": "Findings Assoc. Comput. Linguist. (ACL)",
+    "url": "https://doi.org/10.18653/v1/2025.findings-acl.249",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 196,
+    "key": "peng2024multimath",
+    "title": "MultiMath: Bridging Visual and Mathematical Reasoning for Large Language Models",
+    "authors": "Shuai Peng, Di Fu, Liangcai Gao, Xiuqin Zhong, Hongguang Fu, Zhi Tang",
+    "year": "2024",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2409.00147",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 197,
+    "key": "cn138",
+    "title": "Thinking with Constructions: A Benchmark and Policy Optimization for Visual-Text Interleaved Geometric Reasoning",
+    "authors": "Haokun Zhao, Wanshi Xu, Haidong Yuan, Songjun Cao, Long Ma, Yanghua Xiao",
+    "year": "2026",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2603.18662",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 198,
+    "key": "cn159",
+    "title": "First SFT, Second RL, Third UPT: Continual Improving Multi-Modal LLM Reasoning via Unsupervised Post-Training",
+    "authors": "Lai Wei, Yuting Li, Chen Wang, Yue Wang, Linghe Kong, Weiran Huang, Lichao Sun",
+    "year": "2025",
+    "venue": "Adv. Neural Inf. Process. Syst.",
+    "url": "https://doi.org/10.52202/085713-2084",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 199,
+    "key": "cn140",
+    "title": "MAVIS: Mathematical Visual Instruction Tuning with an Automatic Data Engine",
+    "authors": "Renrui Zhang, Xinyu Wei, Dongzhi Jiang, Ziyu Guo, Yichi Zhang, Chengzhuo Tong, Jiaming Liu, Aojun Zhou, Shanghang Zhang, Gao Peng, Hongsheng Li",
+    "year": "2025",
+    "venue": "Proc. 13th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/db36dcad6baee298a34ffca324b84b09-Abstract-Conference.html",
+    "categories": [
+      "training",
+      "evaluation"
+    ]
+  },
+  {
+    "number": 200,
+    "key": "rafailov2023dpo",
+    "title": "Direct Preference Optimization: Your language model is secretly a reward model",
+    "authors": "Rafael Rafailov, Archit Sharma, Eric Mitchell, Christopher D. Manning, Stefano Ermon, Chelsea Finn",
+    "year": "2023",
+    "venue": "Adv. Neural Inf. Process. Syst.",
+    "url": "https://doi.org/10.52202/075280-2338",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 201,
+    "key": "xiao2023dragon",
+    "title": "A Deep Reinforcement Learning Agent for Geometry Online Tutoring",
+    "authors": "Ziyang Xiao, Dongxiang Zhang",
+    "year": "2023",
+    "venue": "Knowl. Inf. Syst.",
+    "url": "https://doi.org/10.1007/s10115-022-01804-3",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 202,
+    "key": "chu2026gpg",
+    "title": "GPG: A Simple and Strong Reinforcement Learning Baseline for Model Reasoning",
+    "authors": "Xiangxiang Chu, Hailang Huang, Xiao Zhang, Fei Wei, Yong Wang",
+    "year": "2026",
+    "venue": "Proc. 14th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/61715c5379f9061abc9d8efe3f1723e4-Abstract-Conference.html",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 203,
+    "key": "zhao2026gmpo",
+    "title": "Geometric-Mean Policy Optimization",
+    "authors": "Yuzhong Zhao, Yue Liu, Junpeng Liu, Jingye Chen, Xun Wu, Yaru Hao, Tengchao Lv, Shaohan Huang, Lei Cui, Qixiang Ye, Fang Wan, Furu Wei",
+    "year": "2026",
+    "venue": "Proc. 14th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/44a1f18afd6d5cc34d7e5c3d8a80f63b-Abstract-Conference.html",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 204,
+    "key": "zhu2026shuffler1",
+    "title": "Shuffle-R1: Efficient RL Framework for Multimodal Large Language Models via Data-Centric Dynamic Shuffle",
+    "authors": "Linghao Zhu, Yiran Guan, Dingkang Liang, Jianzhong Ju, Zhenbo Luo, Bin Qin, Jian Luan, Yuliang Liu, Xiang Bai",
+    "year": "2026",
+    "venue": "Proc. 14th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c520d1cb9108a27c27227ba039229246-Abstract-Conference.html",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 205,
+    "key": "cn167",
+    "title": "Bring Reason to Vision: Understanding Perception and Reasoning through Model Merging",
+    "authors": "Shiqi Chen, Jinghan Zhang, Tongyao Zhu, Wei Liu, Siyang Gao, Miao Xiong, Manling Li, Junxian He",
+    "year": "2025",
+    "venue": "Proc. Int. Conf. Mach. Learn. (ICML)",
+    "url": "https://arxiv.org/abs/2505.05464",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 206,
+    "key": "cn168",
+    "title": "Can MLLMs Absorb Math Reasoning Abilities from LLMs as Free Lunch?",
+    "authors": "Yijie Hu, Zihao Zhou, Kaizhu Huang, Xiaowei Huang, Qiufeng Wang",
+    "year": "2025",
+    "venue": "Adv. Neural Inf. Process. Syst.",
+    "url": "https://doi.org/10.52202/085713-4361",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 207,
+    "key": "cn169",
+    "title": "Transferring Math Reasoning Abilities from LLMs to MLLMs via Causal-Aware Model Merging",
+    "authors": "Yijie Hu, Guanyu Yang, Zihao Zhou, Bin Dong, Xiaowei Huang, Kaizhu Huang, Qiufeng Wang",
+    "year": "2026",
+    "venue": "Findings Assoc. Comput. Linguist. (EMNLP)",
+    "url": "https://doi.org/10.18653/2026.findings-emnlp.1943",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 208,
+    "key": "cn170",
+    "title": "FRISM: Fine-Grained Reasoning Injection via Subspace-Level Model Merging for Vision–Language Models",
+    "authors": "Chenyu Huang, Peng Ye, Xudong Tan, Jinhan Mu, Shenghe Zheng, Li Shen, Tao Chen",
+    "year": "2026",
+    "venue": "Proc. Int. Conf. Mach. Learn. (ICML)",
+    "url": "https://arxiv.org/abs/2601.21187",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 209,
+    "key": "cn171",
+    "title": "OptMerge: Unifying Multimodal LLM Capabilities and Modalities via Model Merging",
+    "authors": "Yongxian Wei, Runxi Cheng, Weike Jin, Enneng Yang, Li Shen, LU HOU, SiNan Du, Chun Yuan, Xiaochun Cao, Dacheng Tao",
+    "year": "2026",
+    "venue": "Proc. 14th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/64741c1e80cc3bbed205b1c2b040dfa8-Abstract-Conference.html",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 210,
+    "key": "yin2026tinyr1v",
+    "title": "Towards Efficient Multimodal Unified Reasoning Model via Model Merging",
+    "authors": "Qixiang Yin, Huanjin Yao, Jianghao Chen, Jiaxing Huang, Zhicheng Zhao, Fei Su",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR), Findings",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Yin_Towards_Efficient_Multimodal_Unified_Reasoning_Model_via_Model_Merging_CVPRF_2026_paper.pdf",
+    "categories": [
+      "training"
+    ]
+  },
+  {
+    "number": 211,
+    "key": "cn185",
+    "title": "Formal Representation and Solution of Plane Geometric Problems",
+    "authors": "Xiaokai Zhang, Na Zhu, Cheng Qin, Yang Li, Zhenbing Zeng, Tuo Leng",
+    "year": "2024",
+    "venue": "Proc. 4th Workshop Math. Reason. AI, NeurIPS",
+    "url": "https://formalgeo.github.io/papers/zhang2024formal.pdf",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 212,
+    "key": "cn172",
+    "title": "GeoEval: Benchmark for Evaluating LLMs and Multi-Modal Models on Geometry Problem-Solving",
+    "authors": "Jiaxin Zhang, Zhong-Zhi Li, Ming-Liang Zhang, Fei Yin, Cheng-Lin Liu, Yashar Moshfeghi",
+    "year": "2024",
+    "venue": "Findings Assoc. Comput. Linguist. (ACL)",
+    "url": "https://doi.org/10.18653/v1/2024.findings-acl.73",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 213,
+    "key": "cn215",
+    "title": "Do MLLMs Really Understand Space? A Mathematical Spatial Reasoning Evaluation",
+    "authors": "Shuo Lu, Jianjie Cheng, Yinuo Xu, Yongcan Yu, Lijun Sheng, Peijie Wang, Siru Jiang, Yongguan Hu, Lingxiao He, Meng Wang, Qianlong Xie, Xingxing Wang, Ran He, Jian Liang",
+    "year": "2026",
+    "venue": "Findings Assoc. Comput. Linguist. (EMNLP)",
+    "url": "https://doi.org/10.18653/2026.findings-emnlp.1292",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 214,
+    "key": "cn176",
+    "title": "GeoChallenge-90K: A Multi-Answer Multiple-Choice Benchmark for Diagram-Grounded Geometric Reasoning",
+    "authors": "Yushun Zhang, Weiping Fu, Zesheng Yang, Bo Zhao, Lingling Zhang, Jian Zhang, Yumeng Fu, Jiaxing Huang, Jun Liu",
+    "year": "2026",
+    "venue": "Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP)",
+    "url": "https://doi.org/10.18653/2026.emnlp-main.2583",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 215,
+    "key": "cn178",
+    "title": "Measuring Multimodal Mathematical Reasoning with MATH-Vision Dataset",
+    "authors": "Ke Wang, Junting Pan, Weikang Shi, Zimu Lu, Houxing Ren, Aojun Zhou, Mingjie Zhan, Hongsheng Li",
+    "year": "2024",
+    "venue": "Adv. Neural Inf. Process. Syst., Datasets and Benchmarks Track",
+    "url": "https://doi.org/10.52202/079017-3014",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 216,
+    "key": "cn180",
+    "title": "OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems",
+    "authors": "Chaoqun He, Renjie Luo, Yuzhuo Bai, Shengding Hu, Zhen Thai, Junhao Shen, Jinyi Hu, Xu Han, Yujie Huang, Yuxiang Zhang, Jie Liu, Lei Qi, Zhiyuan Liu, Maosong Sun",
+    "year": "2024",
+    "venue": "Proc. 62nd Annu. Meeting Assoc. Comput. Linguist. (ACL), vol. 1, Long Papers",
+    "url": "https://doi.org/10.18653/v1/2024.acl-long.211",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 217,
+    "key": "cn182",
+    "title": "MV-MATH: Evaluating Multimodal Math Reasoning in Multi-Visual Contexts",
+    "authors": "Peijie Wang, Zhong-Zhi Li, Fei Yin, Dekang Ran, Cheng-Lin Liu",
+    "year": "2025",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "url": "https://doi.org/10.1109/cvpr52734.2025.01820",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 218,
+    "key": "cn181",
+    "title": "CMMaTH: A Chinese Multi-modal Math Skill Evaluation Benchmark for Foundation Models",
+    "authors": "Zhongzhi Li, Ming-Liang Zhang, Pei-Jie Wang, Jian Xu, Rui-Song Zhang, Yin Fei, Zhi-Long Ji, Jin-Feng Bai, Zhen-Ru Pan, Jiaxin Zhang, Cheng-Lin Liu",
+    "year": "2025",
+    "venue": "Proc. 31st Int. Conf. Comput. Linguist. (COLING)",
+    "url": "https://arxiv.org/abs/2407.12023",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 219,
+    "key": "cn223",
+    "title": "mmJEE-Eval: A Bilingual Multimodal Benchmark for Evaluating Scientific Reasoning in Vision-Language Models",
+    "authors": "Arka Mukherjee, Shreya Ghosh",
+    "year": "2025",
+    "venue": "Proc. 14th Int. Joint Conf. Natural Lang. Process. and 4th Conf. Asia-Pacific Chapter Assoc. Comput. Linguist. (IJCNLP-AACL), Findings",
+    "url": "https://doi.org/10.18653/v1/2025.findings-ijcnlp.140",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 220,
+    "key": "cn208",
+    "title": "DynaMath: A Dynamic Visual Benchmark for Evaluating Mathematical Reasoning Robustness of Vision Language Models",
+    "authors": "Chengke Zou, Xingang Guo, Rui Yang, Junyu Zhang, Bin Hu, Huan Zhang",
+    "year": "2025",
+    "venue": "Proc. 13th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/78b248ea6f627431bba5029d92be8a3d-Abstract-Conference.html",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 221,
+    "key": "cn209",
+    "title": "Are Multimodal LLMs Robust Against Adversarial Perturbations? RoMMath: A Systematic Evaluation on Multimodal Math Reasoning",
+    "authors": "Yilun Zhao, Guo Gan, Chengye Wang, Chen Zhao, Arman Cohan",
+    "year": "2025",
+    "venue": "Proc. Conf. Nations Americas Chapter Assoc. Comput. Linguist., Hum. Lang. Technol. (NAACL-HLT), vol. 1, Long Papers",
+    "url": "https://doi.org/10.18653/v1/2025.naacl-long.582",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 222,
+    "key": "cn183",
+    "title": "VisioMath: Benchmarking Figure-based Mathematical Reasoning in LMMs",
+    "authors": "Can Li, Ying Liu, Ting Zhang, Mei Wang, Hua Huang",
+    "year": "2026",
+    "venue": "Proc. 14th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8bc74514d554a90c996576f6c373f5f3-Abstract-Conference.html",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 223,
+    "key": "balunovic2025matharena",
+    "title": "MathArena: Evaluating LLMs on Uncontaminated Math Competitions",
+    "authors": "Mislav Balunović, Jasper Dekoninck, Ivo Petrov, Nikola Jovanović, Martin Vechev",
+    "year": "2025",
+    "venue": "Adv. Neural Inf. Process. Syst.",
+    "url": "https://doi.org/10.52202/085713-0679",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 224,
+    "key": "qwen2025qwen25vl",
+    "title": "Qwen2.5-VL Technical Report",
+    "authors": "Shuai Bai, Keqin Chen, Xuejing Liu, Jialin Wang, Wenbin Ge, Sibo Song, Kai Dang, Peng Wang, Shijie Wang, Jun Tang, Humen Zhong, Yuanzhi Zhu, Mingkun Yang, Zhaohai Li, Jianqiang Wan, Pengfei Wang, Wei Ding, Zheren Fu, Yiheng Xu, Jiabo Ye, Xi Zhang, Tianbao Xie, Zesen Cheng, Hang Zhang, Zhibo Yang, Haiyang Xu, Junyang Lin",
+    "year": "2025",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2502.13923",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 225,
+    "key": "qwen2025qwen3vl",
+    "title": "Qwen3-VL Technical Report",
+    "authors": "Shuai Bai, Yuxuan Cai, Ruizhe Chen, Keqin Chen, Xionghui Chen, Zesen Cheng, Lianghao Deng, Wei Ding, Chang Gao, Chunjiang Ge, Wenbin Ge, Zhifang Guo, Qidong Huang, Jie Huang, Fei Huang, Binyuan Hui, Shutong Jiang, Zhaohai Li, Mingsheng Li, Mei Li, Kaixin Li, Zicheng Lin, Junyang Lin, Xuejing Liu, Jiawei Liu, Chenglong Liu, Yang Liu, Dayiheng Liu, Shixuan Liu, Dunjie Lu, Ruilin Luo, Chenxu Lv, Rui Men, Lingchen Meng, Xuancheng Ren, Xingzhang Ren, Sibo Song, Yuchong Sun, Jun Tang, Jianhong Tu, Jianqiang Wan, Peng Wang, Pengfei Wang, Qiuyue Wang, Yuxuan Wang, Tianbao Xie, Yiheng Xu, Haiyang Xu, Jin Xu, Zhibo Yang, Mingkun Yang, Jianxin Yang, An Yang, Bowen Yu, Fei Zhang, Hang Zhang, Xi Zhang, Bo Zheng, Humen Zhong, Jingren Zhou, Fan Zhou, Jing Zhou, Yuanzhi Zhu, Ke Zhu",
+    "year": "2025",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2511.21631",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 226,
+    "key": "cn158",
+    "title": "All Roads Lead to Rome: Incentivizing Divergent Thinking in Vision-Language Models",
+    "authors": "Xinyu Tian, Shu Zou, Zhaoyuan Yang, Mengqi He, Peter Tu, Jing Zhang",
+    "year": "2026",
+    "venue": "Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)",
+    "url": "https://arxiv.org/abs/2604.00479",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 227,
+    "key": "chen2024internvl25",
+    "title": "Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling",
+    "authors": "Zhe Chen, Weiyun Wang, Yue Cao, Yangzhou Liu, Zhangwei Gao, Erfei Cui, Jinguo Zhu, Shenglong Ye, Hao Tian, Zhaoyang Liu, Lixin Gu, Xuehui Wang, Qingyun Li, Yiming Ren, Zixuan Chen, Jiapeng Luo, Jiahao Wang, Tan Jiang, Bo Wang, Conghui He, Botian Shi, Xingcheng Zhang, Han Lv, Yi Wang, Wenqi Shao, Pei Chu, Zhongying Tu, Tong He, Zhiyong Wu, Huipeng Deng, Jiaye Ge, Kai Chen, Kaipeng Zhang, Limin Wang, Min Dou, Lewei Lu, Xizhou Zhu, Tong Lu, Dahua Lin, Yu Qiao, Jifeng Dai, Wenhai Wang",
+    "year": "2024",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2412.05271",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 228,
+    "key": "huang2025vista",
+    "title": "VisualToolAgent (VisTA): A Reinforcement Learning Framework for Visual Tool Selection",
+    "authors": "Zeyi Huang, Yuyang Ji, Anirudh Sundara Rajan, Zefan Cai, Wen Xiao, Haohan Wang, Junjie Hu, Yong Jae Lee",
+    "year": "2025",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2505.20289",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 229,
+    "key": "cn201",
+    "title": "VisOnlyQA: Large Vision Language Models Still Struggle with Visual Perception of Geometric Information",
+    "authors": "Ryo Kamoi, Yusen Zhang, Sarkar Snigdha Sarathi Das, Ranran Haoran Zhang, Rui Zhang",
+    "year": "2025",
+    "venue": "Proc. Conf. Lang. Model. (COLM)",
+    "url": "https://arxiv.org/abs/2412.00947",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 230,
+    "key": "cn026",
+    "title": "Euclid: Supercharging Multimodal LLMs with Synthetic High-Fidelity Visual Descriptions",
+    "authors": "Jiarui Zhang, Ollie Liu, Tianyu Yu, Jinyi Hu, Willie Neiswanger",
+    "year": "2024",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2412.08737",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 231,
+    "key": "cn200",
+    "title": "GePBench: Evaluating Fundamental Geometric Perception for Multimodal Large Language Models",
+    "authors": "Shangyu Xing, Changhao Xiang, Xinyu Liu, Zhangtai Wu, Zhen Wu, Yue Yifan, Yuteng Han, Fei Zhao, Xinyu Dai",
+    "year": "2026",
+    "venue": "Proc. Int. Conf. Mach. Learn. (ICML)",
+    "url": "https://arxiv.org/abs/2412.21036",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 232,
+    "key": "cn206",
+    "title": "Math Blind: Failures in Diagram Understanding Undermine Reasoning in MLLMs",
+    "authors": "Yanpeng Sun, Shan Zhang, Wei Tang, Aotian Chen, Piotr Koniusz, Kai Zou, Yuan Xue, Anton Hengel",
+    "year": "2026",
+    "venue": "Proc. 14th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c9d9659d1d960b53e8121469ef1f2df5-Abstract-Conference.html",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 233,
+    "key": "cn204",
+    "title": "Forgotten Polygons: Multimodal Large Language Models are Shape-Blind",
+    "authors": "William Rudman, Michal Golovanevsky, Amir Bar, Vedant Palit, Yann LeCun, Carsten Eickhoff, Ritambhara Singh",
+    "year": "2025",
+    "venue": "Findings Assoc. Comput. Linguist. (ACL)",
+    "url": "https://doi.org/10.18653/v1/2025.findings-acl.620",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 234,
+    "key": "cn205",
+    "title": "NoReGeo: Non-Reasoning Geometry Benchmark",
+    "authors": "Irina Abdullaeva, Anton Vasiliuk, Elizaveta Goncharova, Temurbek Rahmatullaev, Zagorulko Ivan, Maxim Kurkin, Andrey Kuznetsov",
+    "year": "2026",
+    "venue": "Proc. 40th AAAI Conf. Artif. Intell. (AAAI)",
+    "url": "https://doi.org/10.1609/aaai.v40i23.38960",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 235,
+    "key": "cn207",
+    "title": "Are VLMs Seeing or Just Saying? Uncovering the Illusion of Visual Re-examination",
+    "authors": "Chufan Shi, Cheng Yang, Yaokang Wu, Linghao Jin, Bo Shui, Taylor Berg-Kirkpatrick, Xuezhe Ma",
+    "year": "2026",
+    "venue": "Proc. Int. Conf. Mach. Learn. (ICML)",
+    "url": "https://arxiv.org/abs/2605.15864",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 236,
+    "key": "cn219",
+    "title": "Explain with Visual Keypoints Like a Real Mentor! A Benchmark for Multimodal Solution Explanation",
+    "authors": "Jaewoo Park, Jungyang Park, Dongju Jang, Jiwan Chung, Byungwoo Yoo, Jaewoo Shin, Seonjoon Park, Taehyeong Kim, Youngjae Yu",
+    "year": "2026",
+    "venue": "Proc. AAAI Conf. Artif. Intell.",
+    "url": "https://doi.org/10.1609/aaai.v40i38.40544",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 237,
+    "key": "cn212",
+    "title": "We-Math: Does Your Large Multimodal Model Achieve Human-like Mathematical Reasoning?",
+    "authors": "Runqi Qiao, Qiuna Tan, Guanting Dong, Minhui Wu, Chong Sun, Xiaoshuai Song, Jiapeng Wang, Zhuoma GongQue, Shanglin Lei, YiFan Zhang, Zhe Wei, Miaoxuan Zhang, Runfeng Qiao, Xiao Zong, Yida Xu, Peiqing Yang, Zhimin Bao, Muxi Diao, Chen Li, Honggang Zhang",
+    "year": "2025",
+    "venue": "Proc. 63rd Annu. Meeting Assoc. Comput. Linguist. (ACL), vol. 1, Long Papers",
+    "url": "https://doi.org/10.18653/v1/2025.acl-long.983",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 238,
+    "key": "cn199",
+    "title": "VisAidMath: Benchmarking Visual-Aided Mathematical Reasoning",
+    "authors": "Jingkun Ma, Runzhe Zhan, Yang Li, Di Sun, Hou Pong Chan, Lidia S. Chao, Derek F. Wong",
+    "year": "2026",
+    "venue": "Proc. 64th Annu. Meeting Assoc. Comput. Linguist. (ACL), vol. 1, Long Papers",
+    "url": "https://doi.org/10.18653/v1/2026.acl-long.1719",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 239,
+    "key": "cn187",
+    "title": "MATP-BENCH: Can MLLM Be a Good Automated Theorem Prover for Multimodal Problems?",
+    "authors": "Zhitao He, Zongwei Lyu, Dazhong Chen, Dadi Guo, Yi R. Fung",
+    "year": "2025",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2506.06034",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 240,
+    "key": "cn221",
+    "title": "MM-MATH: Advancing Multimodal Math Evaluation with Process Evaluation and Fine-grained Classification",
+    "authors": "Kai Sun, Yushi Bai, Ji Qi, Lei Hou, Juanzi Li",
+    "year": "2024",
+    "venue": "Findings Assoc. Comput. Linguist. (EMNLP)",
+    "url": "https://aclanthology.org/2024.findings-emnlp.73/",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 241,
+    "key": "cn210",
+    "title": "Is Your Model Really A Good Math Reasoner? Evaluating Mathematical Reasoning with Checklist",
+    "authors": "Zihao Zhou, Shudong Liu, Maizhen Ning, Wei Liu, Jindong Wang, Derek Wong, Xiaowei Huang, Qiufeng Wang, Kaizhu Huang",
+    "year": "2025",
+    "venue": "Proc. 13th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/54d2d38a56a74387d5916ee40e462295-Abstract-Conference.html",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 242,
+    "key": "cn220",
+    "title": "ErrorRadar: Benchmarking Complex Mathematical Reasoning of Multimodal Large Language Models Via Error Detection",
+    "authors": "Yibo Yan, Shen Wang, Jiahao Huo, Hang Li, Boyan Li, Jiamin Su, Xiong Gao, YiFan Zhang, Tianlong Xu, Zhendong Chu, Aoxiao Zhong, Kun Wang, Hui Xiong, Philip S. Yu, Xuming Hu, Qingsong Wen",
+    "year": "2026",
+    "venue": "Findings Assoc. Comput. Linguist. (ACL)",
+    "url": "https://doi.org/10.18653/v1/2026.findings-acl.1217",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 243,
+    "key": "zheng2025processbench",
+    "title": "ProcessBench: Identifying Process Errors in Mathematical Reasoning",
+    "authors": "Chujie Zheng, Zhenru Zhang, Beichen Zhang, Runji Lin, Keming Lu, Bowen Yu, Dayiheng Liu, Jingren Zhou, Junyang Lin",
+    "year": "2025",
+    "venue": "Proc. 63rd Annu. Meeting Assoc. Comput. Linguist. (ACL), vol. 1, Long Papers",
+    "url": "https://doi.org/10.18653/v1/2025.acl-long.50",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 244,
+    "key": "song2025prmbench",
+    "title": "PRMBench: A Fine-grained and Challenging Benchmark for Process-Level Reward Models",
+    "authors": "Mingyang Song, Zhaochen Su, Xiaoye Qu, Jiawei Zhou, Yu Cheng",
+    "year": "2025",
+    "venue": "Proc. 63rd Annu. Meeting Assoc. Comput. Linguist. (ACL), vol. 1, Long Papers",
+    "url": "https://doi.org/10.18653/v1/2025.acl-long.1230",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 245,
+    "key": "ma2026proofbench",
+    "title": "Reliable Fine-Grained Evaluation of Natural Language Math Proofs",
+    "authors": "Wenjie Ma, Andrei Cojocaru, Neel Kolhe, Bradley Louie, Robin Said Sharif, Haihan Zhang, Vincent Zhuang, Matei Zaharia, Sewon Min",
+    "year": "2026",
+    "venue": "Proc. 14th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/764d4fc73ab69289b1e10f15089274f3-Abstract-Conference.html",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 246,
+    "key": "cn214",
+    "title": "GeoBench: Rethinking Multimodal Geometric Problem-Solving via Hierarchical Evaluation",
+    "authors": "Yuan Feng, Yue Yang, Xiaohan He, Jiatong Zhao, Jianlong Chen, DAOCHENG FU, Qi Liu, Renqiu Xia, Bo Zhang, Junchi Yan",
+    "year": "2026",
+    "venue": "Proc. 14th Int. Conf. Learn. Represent. (ICLR)",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0c1e94af650f5c74b1f3da467c2308c2-Abstract-Conference.html",
+    "categories": [
+      "evaluation"
+    ]
+  },
+  {
+    "number": 247,
+    "key": "cn005",
+    "title": "A Rocq-Based Formalization of Hilbert's Geometry: Building a Reusable Foundation for 3D Perpendicularity Theory and Verification",
+    "authors": "Qimeng Zhang, Wensheng Yu",
+    "year": "2026",
+    "venue": "Math. Comput. Appl.",
+    "url": "https://doi.org/10.3390/mca31010025",
+    "categories": []
+  }
+]

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="A survey of multimodal geometric problem solving, with manuscript figures and a searchable bibliography.">
+  <title>Fidelity and Validity in Multimodal Geometric Problem Solving: A Survey</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="figure-dialog.css">
+  <script src="config.js" defer></script>
+  <script src="data/catalog.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="figure-dialog.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Harbin Institute of Technology, back to top">
+        <img src="assets/hit-crest.png" width="46" height="40" alt="Harbin Institute of Technology crest">
+      </a>
+      <nav aria-label="Page sections">
+        <a href="#overview">Overview</a>
+        <a href="#abstract">Abstract</a>
+        <a href="#figures">Figures</a>
+        <a href="#papers">References</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="paper-header" aria-labelledby="paper-title">
+      <h1 id="paper-title">Fidelity and Validity in Multimodal Geometric Problem Solving: A Survey</h1>
+      <p class="authors">
+        <span>Zhixin Liu<sup>1</sup></span>, <span><a href="https://homepage.hit.edu.cn/tonghuasu">Tonghua Su</a><sup>1</sup></span>,
+        <span>Songze Li<sup>1</sup></span>, <span>Qiufeng Wang<sup>2</sup></span>,
+        <span>Peijie Wang<sup>3</sup></span>, <span>Guopeng Liu<sup>1</sup></span>,
+        <span>Cheng-Lin Liu<sup>3</sup></span>
+      </p>
+      <ul class="affiliations" aria-label="Author affiliations">
+        <li><sup>1</sup> Harbin Institute of Technology</li>
+        <li><sup>2</sup> Xi’an Jiaotong-Liverpool University</li>
+        <li><sup>3</sup> Institute of Automation, Chinese Academy of Sciences, and University of Chinese Academy of Sciences</li>
+      </ul>
+      <div class="paper-links">
+        <a class="button primary" id="paper-link" href="assets/manuscript.pdf">Paper PDF</a>
+        <a class="button" id="github-link" hidden>GitHub</a>
+        <a class="button" href="#citation">BibTeX</a>
+      </div>
+    </section>
+
+    <section id="overview" class="section" aria-labelledby="overview-title">
+      <h2 id="overview-title">Overview</h2>
+      <figure id="fig-2">
+        <a class="figure-link" href="assets/figure-2.webp" aria-haspopup="dialog" aria-label="Enlarge the survey organization figure">
+          <img src="assets/figure-2.webp" width="2400" height="833" alt="Survey organization from geometric information extraction and representation through problem solving, training, evaluation, and future directions.">
+        </a>
+        <figcaption>Organization of the survey along the condition-to-deduction pipeline.</figcaption>
+      </figure>
+    </section>
+
+    <section id="abstract" class="section" aria-labelledby="abstract-title">
+      <h2 id="abstract-title">Abstract</h2>
+      <div class="abstract-copy">
+        <p>Multimodal geometric problem solving (MGPS) combines diagram understanding with mathematical deduction and serves as a core testbed for multimodal reasoning. Despite rapid progress in multimodal language models and formal provers, final-answer accuracy alone cannot confirm that a solver read the diagram accurately or reasoned validly. Recent studies advance diagram parsing, symbolic and neural solving, model training, and evaluation, yet these stages are mostly studied in isolation. As a result, the field still lacks a unified view of how extracted conditions support later deductions across the solving pipeline.</p>
+        <p>To bridge this gap, this survey examines MGPS through two core dimensions: <em>condition fidelity</em> and <em>deductive validity</em>. Guided by these dimensions, we link four fragmented areas along a condition-to-deduction pipeline, showing how reliability is established, verified, learned, and measured.</p>
+        <p>Focusing on premise distortion, we analyze how parsing, cross-modal alignment, and representations jointly determine the fidelity and traceability of working premises. To clarify opaque reasoning, we reorganize symbolic, neural, and neuro-symbolic solvers by premise sources, step generation, and checking mechanisms, defining the verifiable boundaries of each paradigm. For capability imbalance, we assess how training signals, schedules, and model merging shape both diagram reading and deduction, separating isolated relation recognition from valid multi-step use. Finally, we explain how protocol differences distort end-to-end evaluation and integrate diagnostic benchmarks to isolate perception, deduction, and checking errors. Overall, this survey exposes widespread verification gaps behind high accuracy and outlines open challenges in complex diagram grounding, cross-domain verification, balanced adaptation, and process-aware evaluation.</p>
+      </div>
+    </section>
+
+    <section id="figures" class="section" aria-labelledby="figures-title">
+      <h2 id="figures-title">Figures</h2>
+      <div class="figure-grid">
+        <figure id="fig-1">
+          <a class="figure-link" href="assets/figure-1.webp" aria-haspopup="dialog" aria-label="Enlarge the motivation and research questions figure">
+            <img src="assets/figure-1.webp" width="2400" height="1325" loading="lazy" alt="The motivation, an example of a solver failure, and the four research questions of the survey.">
+          </a>
+          <figcaption>Motivation and research questions.</figcaption>
+        </figure>
+        <figure id="fig-3">
+          <a class="figure-link" href="assets/figure-3.webp" aria-haspopup="dialog" aria-label="Enlarge the solving workflows figure">
+            <img src="assets/figure-3.webp" width="2400" height="1462" loading="lazy" alt="Workflows of symbolic, neural, and neuro-symbolic solving methods.">
+          </a>
+          <figcaption>Symbolic, neural, and neuro-symbolic solving workflows.</figcaption>
+        </figure>
+        <figure id="fig-4" class="wide-figure">
+          <a class="figure-link" href="assets/figure-4.webp" aria-haspopup="dialog" aria-label="Enlarge the research timeline">
+            <img src="assets/figure-4.webp" width="2400" height="784" loading="lazy" alt="Timeline of representative multimodal geometric problem solving methods from 2023 to 2026.">
+          </a>
+          <figcaption>Timeline of representative MGPS methods (2023–2026).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="papers" class="section paper-list" aria-labelledby="references-title">
+      <div class="section-heading">
+        <h2 id="references-title">Paper List</h2>
+        <a href="data/references.bib" download>Download bibliography</a>
+      </div>
+      <dl class="reference-stats" id="reference-stats" aria-label="Reference counts" aria-describedby="reference-count-note" hidden></dl>
+      <p class="reference-count-note" id="reference-count-note" hidden>A paper can appear in more than one category.</p>
+      <div class="reference-controls" hidden>
+        <label for="paper-search">Search references</label>
+        <input id="paper-search" type="search" placeholder="Title, author, venue, year, category, or reference number">
+        <div class="category-buttons" id="category-buttons" role="group" aria-label="Filter by category"></div>
+      </div>
+      <p class="reference-status" id="reference-status" role="status" hidden></p>
+      <div class="reference-table-wrap" id="reference-table-wrap" hidden>
+        <table class="reference-table" aria-label="Survey references">
+          <colgroup>
+            <col class="title-col">
+            <col class="year-col">
+            <col class="venue-col">
+            <col class="categories-col">
+          </colgroup>
+          <thead>
+            <tr><th scope="col">Title</th><th scope="col">Year</th><th scope="col">Venue</th><th scope="col">Categories</th></tr>
+          </thead>
+          <tbody id="reference-list"></tbody>
+        </table>
+      </div>
+      <button id="show-more" class="button" type="button" hidden>Show more</button>
+      <noscript><p><a href="data/references.json">View the complete reference list</a>.</p></noscript>
+    </section>
+
+    <section id="citation" class="section" aria-labelledby="citation-title">
+      <div class="section-heading">
+        <h2 id="citation-title">Citation</h2>
+        <button class="button" id="copy-citation" type="button" hidden>Copy BibTeX</button>
+      </div>
+      <pre id="bibtex-code"><code>@unpublished{liu_mgps_survey,
+  title  = {Fidelity and Validity in Multimodal Geometric Problem Solving:
+            A Survey},
+  author = {Liu, Zhixin and Su, Tonghua and Li, Songze and Wang, Qiufeng
+            and Wang, Peijie and Liu, Guopeng and Liu, Cheng-Lin},
+  note   = {Manuscript}
+}</code></pre>
+      <p class="copy-status" id="copy-status" role="status" hidden></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a href="mailto:thsu@hit.edu.cn">Contact Tonghua Su</a>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
