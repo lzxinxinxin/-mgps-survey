@@ -33,15 +33,16 @@
     <section class="paper-header" aria-labelledby="paper-title">
       <h1 id="paper-title">Fidelity and Validity in Multimodal Geometric Problem Solving: A Survey</h1>
       <p class="authors">
-        <span>Zhixin Liu<sup>1</sup></span>, <span><a href="https://homepage.hit.edu.cn/tonghuasu">Tonghua Su</a><sup>1</sup></span>,
-        <!-- <span>Songze Li<sup>1</sup></span>, <span>Qiufeng Wang<sup>2</sup></span>,
+        <span>Zhixin Liu<sup>1</sup></span>, <span><a href="https://homepage.hit.edu.cn/tonghuasu">Tonghua Su</a><sup>1,*</sup></span>,
+        <span>Songze Li<sup>1</sup></span>, <span>Qiufeng Wang<sup>2</sup></span>,
         <span>Peijie Wang<sup>3</sup></span>, <span>Guopeng Liu<sup>1</sup></span>,
-        <span>Cheng-Lin Liu<sup>3</sup></span> -->
+        <span>Cheng-Lin Liu<sup>3</sup></span>
       </p>
       <ul class="affiliations" aria-label="Author affiliations">
         <li><sup>1</sup> Harbin Institute of Technology</li>
         <li><sup>2</sup> Xi’an Jiaotong-Liverpool University</li>
         <li><sup>3</sup> Institute of Automation, Chinese Academy of Sciences, and University of Chinese Academy of Sciences</li>
+        <li><sup>*</sup> Corresponding author</li>
       </ul>
       <div class="paper-links">
         <a class="button primary" id="paper-link" href="assets/manuscript.pdf">Paper PDF</a>
@@ -54,18 +55,18 @@
       <h2 id="overview-title">Overview</h2>
       <figure id="fig-2">
         <a class="figure-link" href="assets/figure-2.webp" aria-haspopup="dialog" aria-label="Enlarge the survey organization figure">
-          <img src="assets/figure-2.webp" width="2400" height="833" alt="Survey organization from geometric information extraction and representation through problem solving, training, evaluation, and future directions.">
+          <img src="assets/figure-2.webp" width="2400" height="832" alt="Survey organization from condition extraction and representation through problem solving, training, evaluation, and future directions.">
         </a>
-        <figcaption>Organization of the survey along the condition-to-deduction pipeline.</figcaption>
+        <figcaption>Survey organization along the condition-to-deduction pipeline, covering condition extraction and representation, solving and verification, model adaptation, evaluation, and open challenges.</figcaption>
       </figure>
     </section>
 
     <section id="abstract" class="section" aria-labelledby="abstract-title">
       <h2 id="abstract-title">Abstract</h2>
       <div class="abstract-copy">
-        <p>Multimodal geometric problem solving (MGPS) combines diagram understanding with mathematical deduction and serves as a core testbed for multimodal reasoning. Despite rapid progress in multimodal language models and formal provers, final-answer accuracy alone cannot confirm that a solver read the diagram accurately or reasoned validly. Recent studies advance diagram parsing, symbolic and neural solving, model training, and evaluation, yet these stages are mostly studied in isolation. As a result, the field still lacks a unified view of how extracted conditions support later deductions across the solving pipeline.</p>
-        <p>To bridge this gap, this survey examines MGPS through two core dimensions: <em>condition fidelity</em> and <em>deductive validity</em>. Guided by these dimensions, we link four fragmented areas along a condition-to-deduction pipeline, showing how reliability is established, verified, learned, and measured.</p>
-        <p>Focusing on premise distortion, we analyze how parsing, cross-modal alignment, and representations jointly determine the fidelity and traceability of working premises. To clarify opaque reasoning, we reorganize symbolic, neural, and neuro-symbolic solvers by premise sources, step generation, and checking mechanisms, defining the verifiable boundaries of each paradigm. For capability imbalance, we assess how training signals, schedules, and model merging shape both diagram reading and deduction, separating isolated relation recognition from valid multi-step use. Finally, we explain how protocol differences distort end-to-end evaluation and integrate diagnostic benchmarks to isolate perception, deduction, and checking errors. Overall, this survey exposes widespread verification gaps behind high accuracy and outlines open challenges in complex diagram grounding, cross-domain verification, balanced adaptation, and process-aware evaluation.</p>
+        <p>Multimodal geometric problem solving (MGPS) couples fine-grained diagram interpretation with rigorous mathematical deduction. Although multimodal language models and automated theorem provers have achieved steady gains, final-answer accuracy alone cannot verify whether a solver reads the diagram faithfully or derives its result through valid reasoning. Existing studies largely examine diagram parsing, geometric solving, model adaptation, and evaluation in isolation, leaving cross-stage error propagation rarely analyzed within a unified framework.</p>
+        <p>This survey establishes a unified framework centered on <strong><em>condition fidelity</em></strong> and <strong><em>deductive validity</em></strong>, linking the four stages of condition extraction and representation, reasoning and verification, model adaptation, and evaluation. First, we show how premise distortions introduced during parsing, cross-modal alignment, or representation encoding can alter the original problem while remaining undetected by syntax or internal consistency checks. Second, we compare symbolic, neural, and neuro-symbolic solvers by premise sources, step generation, and checking roles, delineating what each paradigm explicitly verifies and which errors remain outside its checks. Third, we analyze how training signals, schedules, and model merging shape perception and deduction unevenly, separating isolated relation recognition from valid multi-step use. Fourth, we show how split overlap, grading rules, and inference budgets skew reported accuracy, and integrate diagnostic benchmarks to isolate perception, deduction, and checking failures.</p>
+        <p>Taken together, this survey provides a clear basis for comparing geometric solvers beyond overall accuracy and outlines open challenges in complex diagram grounding, cross-domain verification, balanced adaptation, and process-aware evaluation. A curated paper list and resource repository are available at <a href="https://lzxinxinxin.github.io/-mgps-survey/">https://lzxinxinxin.github.io/-mgps-survey</a>.</p>
       </div>
     </section>
 
@@ -76,19 +77,19 @@
           <a class="figure-link" href="assets/figure-1.webp" aria-haspopup="dialog" aria-label="Enlarge the motivation and research questions figure">
             <img src="assets/figure-1.webp" width="2400" height="1325" loading="lazy" alt="The motivation, an example of a solver failure, and the four research questions of the survey.">
           </a>
-          <figcaption>Motivation and research questions.</figcaption>
+          <figcaption>Motivation and problem map. Final-answer accuracy alone cannot distinguish failures of condition fidelity from failures of deductive validity, motivating four research questions (Q1–Q4).</figcaption>
         </figure>
         <figure id="fig-3">
           <a class="figure-link" href="assets/figure-3.webp" aria-haspopup="dialog" aria-label="Enlarge the solving workflows figure">
             <img src="assets/figure-3.webp" width="2400" height="1462" loading="lazy" alt="Workflows of symbolic, neural, and neuro-symbolic solving methods.">
           </a>
-          <figcaption>Symbolic, neural, and neuro-symbolic solving workflows.</figcaption>
+          <figcaption>Symbolic, neural, and neuro-symbolic solving workflows. Dashed borders indicate implicit condition reading, and dashed arrows denote feedback or refinement loops.</figcaption>
         </figure>
         <figure id="fig-4" class="wide-figure">
           <a class="figure-link" href="assets/figure-4.webp" aria-haspopup="dialog" aria-label="Enlarge the research timeline">
             <img src="assets/figure-4.webp" width="2400" height="784" loading="lazy" alt="Timeline of representative multimodal geometric problem solving methods from 2023 to 2026.">
           </a>
-          <figcaption>Timeline of representative MGPS methods (2023–2026).</figcaption>
+          <figcaption>Timeline of representative recent MGPS methods (2023–2026), grouped by their primary solving roles in Section 3.</figcaption>
         </figure>
       </div>
     </section>

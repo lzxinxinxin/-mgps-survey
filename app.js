@@ -38,7 +38,7 @@
   if (!references.length) return;
 
   const topics = new Map([
-    ["information", "Geometric Information"],
+    ["information", "Condition Extraction and Representation"],
     ["methods", "Solving Methods"],
     ["training", "Training & Adaptation"],
     ["evaluation", "Evaluation"],
