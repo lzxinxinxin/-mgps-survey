@@ -1,6 +1,7 @@
 <div align="center">
 <h1>Fidelity and Validity in Multimodal Geometric Problem Solving: A Survey</h1>
-<p>Zhixin Liu, <a href="https://homepage.hit.edu.cn/tonghuasu">Tonghua Su</a>, Songze Li, Qiufeng Wang, Peijie Wang, Guopeng Liu, and Cheng-Lin Liu</p>
+<p>Zhixin Liu, <a href="https://homepage.hit.edu.cn/tonghuasu">Tonghua Su</a> et al.</p>
+<!-- <p>Zhixin Liu, <a href="https://homepage.hit.edu.cn/tonghuasu">Tonghua Su</a>, Songze Li, Qiufeng Wang, Peijie Wang, Guopeng Liu, and Cheng-Lin Liu</p> -->
 <p><a href="https://lzxinxinxin.github.io/-mgps-survey/">Project Page</a> · <a href="assets/manuscript.pdf">Paper PDF</a> · <a href="#paper-list">Paper List</a> · <a href="#citation">Citation</a></p>
 </div>
 
